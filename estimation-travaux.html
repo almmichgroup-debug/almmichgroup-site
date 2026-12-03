@@ -59,7 +59,7 @@ footer a{color:var(--gold2);text-decoration:none}
 <div class="wrap">
 <span class="free">مجاني 100%</span>
 <h1>شحال غادي يكلّفك إصلاح دارك؟</h1>
-<p class="sub">جاوب على 4 أسئلة بسيطة، وتوصّل بـ<strong>تقديرين مفصّلين</strong> — مستوى متوسط ومستوى عالي — كل واحد بجدول مفصّل حسب أصناف الأشغال، وقابل للتحميل PDF. التقدير إرشادي من باقاتنا المنشورة، والدفي الحقيقي كيتبنى بعد زيارة الموقع.</p>
+<p class="sub">جاوب على أسئلة بسيطة، وتوصّل بـ<strong>تقديرين أوليين</strong> — مستوى متوسط ومستوى عالي — بجدول مفصّل حسب أصناف الأشغال، وقابل للتحميل PDF. ولكن انتبه: <strong>الإصلاح ما كيتثمّنش غير بالمساحة</strong> — الثمن الحقيقي كيتبنى ملي كنشوفو بعينينا شنو غادي يتصلح: الأضرار الظاهرة والمخفية، وشنو صالح يبقى وشنو خاصو يتبدل. التقدير هنا غير توجيه أولي، والخطوة الصحيحة هي زيارة المعاينة.</p>
 
 <form id="quiz" novalidate>
 <div class="card">
@@ -90,13 +90,28 @@ footer a{color:var(--gold2);text-decoration:none}
 </div>
 
 <div class="card">
-<div class="q">4 — الحالة الحالية للعقار</div>
+<div class="q">4 — شنو غادي يتصلح؟ (اختر كل ما ينطبق)</div>
+<div class="opts" id="q-repairs">
+<div class="opt" data-v="تسربات وعزل الأسطح">💧 تسربات وعزل الأسطح</div>
+<div class="opt" data-v="شقوق ورطوبة في الجدران">🧱 شقوق ورطوبة في الجدران</div>
+<div class="opt" data-v="تجديد الحمامات والمطبخ">🚿 تجديد الحمامات والمطبخ</div>
+<div class="opt" data-v="صباغة وتغطيات">🎨 صباغة وتغطيات</div>
+<div class="opt" data-v="سباكة وكهرباء">🔌 سباكة وكهرباء</div>
+<div class="opt" data-v="واجهة خارجية">🏛️ واجهة خارجية</div>
+<div class="opt" data-v="إصلاح شامل للدار كاملة">🔑 إصلاح شامل للدار كاملة</div>
+<div class="opt" data-v="حاجة أخرى">➕ حاجة أخرى</div>
+</div>
+<p class="note">هاد الاختيار كيعاونا نوجّدو الزيارة: كنعرفو شنو نشوفو وشنو نقيسو عندك.</p>
+</div>
+
+<div class="card">
+<div class="q">5 — الحالة الحالية للعقار</div>
 <div class="opts" id="q-state">
 <div class="opt" data-v="جيدة — تجديد خفيف">جيدة — تجديد خفيف</div>
 <div class="opt" data-v="متوسطة — إصلاح شامل">متوسطة — إصلاح شامل</div>
 <div class="opt" data-v="متدهورة — إعادة تأهيل">متدهورة — إعادة تأهيل</div>
 </div>
-<p class="err" id="err">المرجو إكمال جميع الأسئلة (النوع، المدينة، مساحة صحيحة، والحالة).</p>
+<p class="err" id="err">المرجو إكمال جميع الأسئلة (النوع، المدينة، مساحة صحيحة، شنو غادي يتصلح، والحالة).</p>
 </div>
 
 <button type="submit" class="btn gold">احسب التقديرين ←</button>
@@ -121,11 +136,11 @@ footer a{color:var(--gold2);text-decoration:none}
 </div>
 
 <div class="card">
-<p class="note">⚠️ هاد التقدير إرشادي مبني على الباقات المنشورة في موقعنا ونطاقات السوق؛ الأثمنة النهائية كتتحدد في دفي مكتوب بعد زيارة الموقع وقياس الأشغال الحقيقية. التوزيع بين الأصناف توزيع إرشادي تقريبي.</p>
+<p class="note">⚠️ هادا <strong>تقدير أولي توجيهي فقط</strong>، مبني على الباقات المنشورة. الإصلاح ما كيتثمّنش غير بالمتر: خاصنا نشوفو شنو غادي يتصلح بعينينا — الأضرار المخفية (رطوبة داخل الجدران، حالة الشبكات، سلامة العزل القديم) كتبدّل الثمن من دار لدار. <strong>الثمن الحقيقي كيخرج في دفي مكتوب بعد زيارة المعاينة وقياس الأشغال الفعلية.</strong> التوزيع بين الأصناف توزيع إرشادي تقريبي.</p>
 <div class="cta">
-<button class="btn" id="btn-pdf">⬇️ حمّل التقديرين PDF</button>
-<a class="btn wa" id="btn-wa" target="_blank" rel="noopener">💬 صيفط ليا هاد التقدير في واتساب وطلب زيارة</a>
-<a class="btn gold" href="estimateur.html">جرّب المقدّر السريع ديالنا أيضاً</a>
+<a class="btn wa" id="btn-wa" target="_blank" rel="noopener">💬 احجز زيارة معاينة — نشوفو شنو غادي يتصلح</a>
+<a class="btn" href="reserver-visite.html">📅 احجز زيارة من الموقع</a>
+<button class="btn gold" id="btn-pdf">⬇️ حمّل التقديرين PDF</button>
 </div>
 </div>
 </div>
@@ -143,6 +158,8 @@ var LOTS=[["أعمال تحضيرية وهدم خفيف",5],["السباكة و�
 var sel={type:"",state:""};
 function bindOpts(id,key){var box=document.getElementById(id);box.addEventListener('click',function(e){var o=e.target.closest('.opt');if(!o)return;box.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel')});o.classList.add('sel');sel[key]=o.getAttribute('data-v');});}
 bindOpts('q-type','type');bindOpts('q-state','state');
+var repairs=[];
+document.getElementById('q-repairs').addEventListener('click',function(e){var o=e.target.closest('.opt');if(!o)return;o.classList.toggle('sel');var v=o.getAttribute('data-v');var i=repairs.indexOf(v);if(i>=0){repairs.splice(i,1);}else{repairs.push(v);}});
 function fmt(n){return Math.round(n).toLocaleString('fr-FR').replace(/,/g,' ');}
 function rows(tbody,min,max){var h="";LOTS.forEach(function(l){var a=min*l[1]/100,b=max*l[1]/100;h+="<tr><td>"+l[0]+" ("+l[1]+"%)</td><td class='n'>"+fmt(a)+"</td><td class='n'>"+fmt(b)+"</td></tr>";});document.getElementById(tbody).innerHTML=h;}
 var last={};
@@ -151,15 +168,15 @@ e.preventDefault();
 var city=document.getElementById('q-city').value;
 var surf=parseFloat(document.getElementById('q-surface').value);
 var err=document.getElementById('err');
-if(!sel.type||!city||!surf||surf<10||!sel.state){err.style.display='block';return;}
+if(!sel.type||!city||!surf||surf<10||!sel.state||repairs.length===0){err.style.display='block';return;}
 err.style.display='none';
 var midMin=surf*3500,midMax=surf*5000,hiMin=surf*5000,hiMax=surf*8000;
-last={type:sel.type,city:city,surf:surf,state:sel.state,midMin:midMin,midMax:midMax,hiMin:hiMin,hiMax:hiMax};
-document.getElementById('summary').textContent=sel.type+" في "+city+" — مساحة الأشغال "+surf+" م² — الحالة: "+sel.state+".";
+last={type:sel.type,city:city,surf:surf,state:sel.state,repairs:repairs.join('، '),midMin:midMin,midMax:midMax,hiMin:hiMin,hiMax:hiMax};
+document.getElementById('summary').textContent=sel.type+" في "+city+" — مساحة الأشغال "+surf+" م² — شنو غادي يتصلح: "+last.repairs+" — الحالة: "+sel.state+".";
 document.getElementById('tot-mid').textContent=fmt(midMin)+" – "+fmt(midMax)+" درهم";
 document.getElementById('tot-high').textContent=fmt(hiMin)+" – "+fmt(hiMax)+" درهم";
 rows('rows-mid',midMin,midMax);rows('rows-high',hiMin,hiMax);
-var msg="السلام، درت تقدير الإصلاح في موقعكم: "+sel.type+" في "+city+"، "+surf+" م²، الحالة: "+sel.state+". التقدير المتوسط: "+fmt(midMin)+" – "+fmt(midMax)+" درهم، والعالي: "+fmt(hiMin)+" – "+fmt(hiMax)+" درهم. بغيت زيارة باش نتوصل بالدفي الحقيقي.";
+var msg="السلام، بغيت زيارة معاينة للإصلاح: "+sel.type+" في "+city+"، "+surf+" م². شنو غادي يتصلح: "+last.repairs+". الحالة: "+sel.state+". التقدير الأولي من الموقع: متوسط "+fmt(midMin)+" – "+fmt(midMax)+" درهم، عالي "+fmt(hiMin)+" – "+fmt(hiMax)+" درهم — وبغيت الدفي الحقيقي بعد ما تشوفو الأشغال.";
 document.getElementById('btn-wa').href="https://wa.me/212661841633?text="+encodeURIComponent(msg);
 var r=document.getElementById('results');r.classList.remove('hidden');r.scrollIntoView({behavior:'smooth'});
 });
@@ -168,14 +185,14 @@ function lotRows(min,max){var h="";LOTS.forEach(function(l){h+="<tr><td style='b
 var today=new Date().toLocaleDateString('fr-FR');
 var html="<div style='font-family:sans-serif;direction:rtl;color:#1c2733;padding:10px'>"
 +"<h2 style='color:#0B3D2E'>ALMMICH GROUP — تقدير أشغال إصلاح</h2>"
-+"<p>التاريخ: "+today+" · "+last.type+" في "+last.city+" · مساحة الأشغال: "+last.surf+" م² · الحالة: "+last.state+"</p>"
++"<p>التاريخ: "+today+" · "+last.type+" في "+last.city+" · مساحة الأشغال: "+last.surf+" م² · شنو غادي يتصلح: "+last.repairs+" · الحالة: "+last.state+"</p>"
 +"<h3 style='color:#0B3D2E'>التقدير الأول — المستوى المتوسط (3 500 – 5 000 درهم/م²)</h3>"
 +"<p><strong>المجموع التقديري: "+fmt(last.midMin)+" – "+fmt(last.midMax)+" درهم</strong></p>"
 +"<table style='width:100%;border-collapse:collapse'><tr><th style='border:1px solid #ccc;padding:6px;text-align:right'>صنف الأشغال</th><th style='border:1px solid #ccc;padding:6px'>من (درهم)</th><th style='border:1px solid #ccc;padding:6px'>إلى (درهم)</th></tr>"+lotRows(last.midMin,last.midMax)+"</table>"
 +"<h3 style='color:#0B3D2E;margin-top:18px'>التقدير الثاني — المستوى العالي (5 000 – 8 000 درهم/م²)</h3>"
 +"<p><strong>المجموع التقديري: "+fmt(last.hiMin)+" – "+fmt(last.hiMax)+" درهم</strong></p>"
 +"<table style='width:100%;border-collapse:collapse'><tr><th style='border:1px solid #ccc;padding:6px;text-align:right'>صنف الأشغال</th><th style='border:1px solid #ccc;padding:6px'>من (درهم)</th><th style='border:1px solid #ccc;padding:6px'>إلى (درهم)</th></tr>"+lotRows(last.hiMin,last.hiMax)+"</table>"
-+"<p style='font-size:12px;color:#5b6b7a;margin-top:16px'>تقدير إرشادي من باقات Almmich Group المنشورة؛ التوزيع بين الأصناف تقريبي، والأثمنة النهائية تتحدد في دفي مكتوب بعد زيارة الموقع. واتساب: 0661841633 · almmichgroup.com</p></div>";
++"<p style='font-size:12px;color:#5b6b7a;margin-top:16px'>تقدير أولي توجيهي من باقات Almmich Group المنشورة؛ الإصلاح يُثمّن بعد معاينة ما سيُصلح فعلياً، والأثمنة النهائية تتحدد في دفي مكتوب بعد زيارة الموقع. واتساب: 0661841633 · almmichgroup.com</p></div>";
 var pa=document.getElementById('printArea');pa.innerHTML=html;
 if(window.html2pdf){pa.style.display='block';html2pdf().set({margin:10,filename:'estimation-almmich-group.pdf',image:{type:'jpeg',quality:.95},html2canvas:{scale:2},jsPDF:{unit:'mm',format:'a4'}}).from(pa).save().then(function(){pa.style.display='none';});}
 else{window.print();pa.style.display='none';}
