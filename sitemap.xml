@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://almmichgroup.com/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://almmichgroup.com/a-propos.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://almmichgroup.com/realisations.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://almmichgroup.com/services.html</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://almmichgroup.com/contact.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://almmichgroup.com/kenitra.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/rabat.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/rabat-fr.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/rabat-en.html</loc><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/rabat.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/rabat.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/rabat-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/rabat-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/rabat.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/rabat-fr.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/rabat.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/rabat-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/rabat-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/rabat.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/rabat-en.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/rabat.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/rabat-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/rabat-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/rabat.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://almmichgroup.com/sale.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://almmichgroup.com/temara.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/casablanca.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/casablanca-fr.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/casablanca-en.html</loc><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/casablanca.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/casablanca.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/casablanca-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/casablanca-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/casablanca.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/casablanca-fr.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/casablanca.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/casablanca-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/casablanca-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/casablanca.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/casablanca-en.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/casablanca.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/casablanca-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/casablanca-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/casablanca.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://almmichgroup.com/bouskoura.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/marrakech.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/marrakech-fr.html</loc><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://almmichgroup.com/marrakech-en.html</loc><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/marrakech.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/marrakech.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/marrakech-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/marrakech-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/marrakech.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/marrakech-fr.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/marrakech.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/marrakech-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/marrakech-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/marrakech.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://almmichgroup.com/marrakech-en.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://almmichgroup.com/marrakech.html"/><xhtml:link rel="alternate" hreflang="fr" href="https://almmichgroup.com/marrakech-fr.html"/><xhtml:link rel="alternate" hreflang="en" href="https://almmichgroup.com/marrakech-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://almmichgroup.com/marrakech.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://almmichgroup.com/agadir.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://almmichgroup.com/tanger.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://almmichgroup.com/fes.html</loc><lastmod>2026-11-17</lastmod></url>
@@ -109,4 +109,6 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://almmichgroup.com/demolition-maroc.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://almmichgroup.com/renovation-villa-maroc.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://almmichgroup.com/prix-gros-oeuvre-maroc.html</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
