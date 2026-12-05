@@ -1330,8 +1330,7 @@ document.addEventListener('click', function(e){
   else if(h.indexOf('tel:') === 0) gtag('event', 'call_click', {transport_type:'beacon'});
   else if(h.indexOf('#devis') > -1) gtag('event', 'devis_click', {transport_type:'beacon'});
 });
-var saved = 'ar'; try{ saved = localStorage.getItem('almmich-lang') || 'ar'; }catch(e){}
-setLang(saved);
+setLang('ar'); /* langfix 2026-12-05 (q111): page language always wins on load; switcher choice applies in-session and is saved for same-language pages */
 </script>
 <script>
 /* GA4 — suivi des clics importants : WhatsApp, appel, devis */
