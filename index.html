@@ -4131,19 +4131,71 @@ window.addEventListener("load", function(){
     new MutationObserver(function(){ splitHeroTitle(); }).observe(__heroTitleEl, {childList:true});
   }
 
+  /* ===== شبكة أمان العنوان (إصلاح 2026-12-07 — عيب « العنوان مخفي حتى تبديل اللغة »):
+     السبب الجذري المثبت محلياً (مسبار LightPanda بسلسلة زمنية + تجميد rAF): أنيميشن الدخول القديمة بـ.from() كانت تكتب الحالة المخفية (yPercent:115 داخل أقنعة overflow:hidden) في الـDOM لحظة إنشاء الـtimeline، والإظهار رهين وحيد بتقدّم GSAP ticker (rAF) — مع تجميد rAF بقيت الكلمة عند ty=115 من t=2501ms إلى t=12001ms بلا حراك، ولا أي مسار آخر يعيدها (تبديل اللغة كان « يصلحها » صدفة: setLang يعيد بناء السبانات بلا التحويل المضمّن).
+     الإصلاح: (1) العنوان ظاهر افتراضياً في CSS — لا إخفاء مسبقاً أبداً؛ (2) الحالة المخفية تُضبط بـgsap.set داخل نفس كتلة إنشاء الأنيميشن، والأنيميشن بـ.to() نحو الحالة الطبيعية؛ (3) هاد الشبكة: إلا بقات الكلمات مخفية/منزاحة بعد المهلة، كتفرض الإظهار النهائي وكتقتل توينات الدخول. ===== */
+  window.__heroIntroDone = false;
+  function heroSafety(finalCheck){
+    if (window.__heroIntroDone) return;
+    var words = document.querySelectorAll('.hero-title .wword');
+    if (!words.length) return;
+    var stuck = false;
+    for (var i = 0; i < words.length; i++){
+      var w = words[i];
+      var tf = getComputedStyle(w).transform;
+      if (!tf || tf === 'none') continue;
+      var m = tf.match(/matrix(?:3d)?\(([^)]+)\)/);
+      if (!m) continue;
+      var p = m[1].split(',').map(parseFloat);
+      var ty = (p.length === 16) ? p[13] : p[5];
+      /* الفحص الأول (1.2s): نفرض غير إلا كانت الكلمة مخفية كلياً (منزاحة ≥ 95% من ارتفاعها) — الأنيميشن السليمة في وسط طيرانها ما كتتقطعش.
+         الفحص الأخير: أي انزياح باقي > 2px والأنيميشن ما سالاتش = عالق → نفرض الإظهار. */
+      if (finalCheck ? (Math.abs(ty) > 2) : (Math.abs(ty) >= (w.offsetHeight || 1) * 0.95)) { stuck = true; break; }
+    }
+    if (!stuck) return;
+    window.__heroIntroDone = true;
+    var targets = '.hero-title .wword, .hero-tag, .hero-sub, .hero-btns, .hero-wa-line';
+    if (window.gsap){
+      gsap.killTweensOf(targets);
+      gsap.set('.hero-title .wword', {clearProps:'transform'});
+      gsap.set('.hero-tag, .hero-sub, .hero-btns, .hero-wa-line', {clearProps:'transform,opacity'});
+    }
+    /* كتابة مباشرة في الـDOM أيضاً: إلا كان الـticker مجمّداً، gsap.set بوحدو ما كيترندرش حتى للتيك الموالي */
+    document.querySelectorAll(targets).forEach(function(el){
+      el.style.transform = '';
+      el.style.opacity = '';
+    });
+  }
+  window.__heroSafety = heroSafety;
+  function armHeroSafety(){
+    setTimeout(function(){ heroSafety(false); }, 1200);
+    setTimeout(function(){ heroSafety(true); }, 3200);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', armHeroSafety);
+  else armHeroSafety();
+
   function init(){
     if (!window.gsap) return;
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     /* --- العنوان: التقسيم كيوقع في splitHeroTitle() (برا init) باش يخدم بلا GSAP ويتعاود بعد الترجمة --- */
     splitHeroTitle();
-    var tl = gsap.timeline({defaults:{ease:'power3.out'}});
-    tl.from('.hero-media .bg', {scale:1.12, transformOrigin:'6% 10%', duration:1.8, ease:'power2.out'}, 0)
-      .from('.hero-tag', {y:24, opacity:0, duration:.8}, .15)
-      .from('.hero-title .wword', {yPercent:115, duration:1.05, ease:'power4.out', stagger:.1}, '-=.5')
-      .from('.hero-sub', {y:28, opacity:0, duration:.8}, '-=.6')
-      .from('.hero-btns', {y:22, opacity:0, duration:.7}, '-=.55')
-      .from('.hero-wa-line', {opacity:0, duration:.7}, '-=.4');
+    /* FOUC-safe: الحالات المخفية تُضبط بـgsap.set هنا، في نفس اللحظة وبنفس الكتلة، والأنيميشن بـ.to() نحو الحالة الطبيعية الظاهرة في CSS — بلا .from() (كانت تكتب الإخفاء في الـDOM وترهن الإظهار بالـticker وحده) */
+    gsap.set('.hero-media .bg', {scale:1.12, transformOrigin:'6% 10%'});
+    gsap.set('.hero-tag', {y:24, opacity:0});
+    gsap.set('.hero-title .wword', {yPercent:115});
+    gsap.set('.hero-sub', {y:28, opacity:0});
+    gsap.set('.hero-btns', {y:22, opacity:0});
+    gsap.set('.hero-wa-line', {opacity:0});
+    var tl = gsap.timeline({defaults:{ease:'power3.out'}, onComplete:function(){ window.__heroIntroDone = true; }});
+    tl.to('.hero-media .bg', {scale:1, duration:1.8, ease:'power2.out'}, 0)
+      .to('.hero-tag', {y:0, opacity:1, duration:.8}, .15)
+      .to('.hero-title .wword', {yPercent:0, duration:1.05, ease:'power4.out', stagger:.1}, '-=.5')
+      .to('.hero-sub', {y:0, opacity:1, duration:.8}, '-=.6')
+      .to('.hero-btns', {y:0, opacity:1, duration:.7}, '-=.55')
+      .to('.hero-wa-line', {opacity:1, duration:.7}, '-=.4');
+    /* شبكة أمان متأخرة: كتغطي init المتأخرة (load بطيئة) — إلا علقت الأنيميشن، الإظهار مضمون */
+    setTimeout(function(){ heroSafety(true); }, 2600);
 
     if (!window.ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
