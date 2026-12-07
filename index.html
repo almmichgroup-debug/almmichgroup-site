@@ -1294,6 +1294,8 @@ a.nx-card{color:inherit}
 /* إصلاح 1 (2026-12-07): شارة الشعار المدمجة في img-hero.webp عند الحافة اليسرى للصورة — object-position يزيح نافذة العرض لليسار باش ما يقصّهاش الـcover */
 .hero-media img.bg,.hero-media video{object-position:10% 50%}
 .hero-media .bg{will-change:transform}
+/* إصلاح 3 (2026-12-07): الشارة المدمجة في الصورة (قياس مباشر على img-hero.webp: ‏x:38→233، ‏y:38→233 من 1600×900) كانت مقصوصة من الأعلى في الحي + منتقي اللغة فوق قوسها. السبب بالأرقام (1920×1000): صندوق .hero-media عند inset:-6% 0 كيبدا ‎−60px فوق الشاشة وارتفاعه 1120px؛ الـcover على صورة 1600×900 كيعطي مقياس 1.2444 وارتفاعاً معروضاً 1120px = ارتفاع الصندوق بالضبط (الـobject-position العمودي بلا أثر — لا فائض عمودي)، فأعلى الشارة عند 38×1.2444=47px من أعلى الصندوق = ‎−13px على الشاشة (مقصوص)، ومنتقي اللغة (navbar ثابت 84px، المنتقي ‏y≈25→59 عند الطرف الأيسر في RTL) كيغطي قوسها. الإصلاح: نفس ارتفاع الصندوق 112% موزعاً لتحت (inset:2% 0 -14%) → أعلى الشارة عند ‎+67px على الشاشة: كاملة وتحت المنتقي (‎59px) بهامش ‎~8px. أمان الـparallax القديم (كيهبّط الحاوية ‎+0.26×scrollY): الفائض السفلي 140px والتغطية العلوية محفوظة في كل مواضع السكرول */
+.hero-media{inset:2% 0 -14% 0}
 .hero-title .wmask{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
 .hero-title .wword{display:inline-block;will-change:transform}
 #services-grid .sg-card{will-change:transform,opacity;transition:transform .5s cubic-bezier(.22,1,.36,1)}
@@ -4093,20 +4095,33 @@ window.addEventListener("load", function(){
 /* ===== Experience immersive 2026-12-07 v3 — رحلة سينمائية بالسكرول (تجربة SOLCO) :
    المحتوى 100% في HTML الخام (ق137) — الحركات تحسين فقط، الصفحة كاملة وظاهرة بلا JS ===== */
 (function(){
+  /* ===== إصلاح « Rénover. » الذهبية (2026-12-07) — سببان مثبتان بالأدلة:
+     (1) على الجذر الحي، ملفا assets/vendor/gsap.min.js وScrollTrigger.min.js كيرجعو 404 (تحقق curl + مسبار LightPanda على الحي: gsap=undefined وwword=0) → init() كتوقف عند بوابة GSAP قبل التقسيم → العنوان كيبقى نصاً عادياً أبيض مستقيماً.
+     (2) setLang() كتبدّل innerHTML ديال الـH1 بنص القاموس الخام فكتحيّد السبانات نهائياً بعد أي تبديل لغة (مسبار LightPanda محلي: بعد setLang('fr') الـwword من 3 إلى 0).
+     الحل: تقسيم vanilla مستقل على GSAP كيخدم مباشرة، وكيتعاود تلقائياً عبر MutationObserver كلما تبدّل محتوى العنوان — بلا ما يتقاس نظام الترجمة. القواميس الثلاثة (FR/EN/AR) فيها نفس الشعار اللاتيني، فالكلمة الوسطى كتتلون بالذهبي المائل في اللغات الثلاث. ===== */
+  function splitHeroTitle(){
+    var title = document.querySelector('.hero-title');
+    if (!title || title.querySelector('.wword')) return;
+    var words = title.textContent.trim().split(/\s+/);
+    var mid = Math.floor(words.length / 2);
+    title.innerHTML = words.map(function(w, i){
+      var acc = (i === mid && /[A-Za-zÀ-ÿ]/.test(w)) ? ' accent' : '';
+      return '<span class="wmask"><span class="wword' + acc + '">' + w + '</span></span>';
+    }).join(' ');
+  }
+  window.__splitHeroTitle = splitHeroTitle;
+  splitHeroTitle();
+  var __heroTitleEl = document.querySelector('.hero-title');
+  if (__heroTitleEl && window.MutationObserver){
+    new MutationObserver(function(){ splitHeroTitle(); }).observe(__heroTitleEl, {childList:true});
+  }
+
   function init(){
     if (!window.gsap) return;
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    /* --- العنوان: تقسيم كلمة كلمة (أقنعة) + الكلمة الوسطى بخط serif مائل ذهبي بحال « a form. » --- */
-    var title = document.querySelector('.hero-title');
-    if (title && !title.querySelector('.wword')) {
-      var words = title.textContent.trim().split(/\s+/);
-      var mid = Math.floor(words.length / 2);
-      title.innerHTML = words.map(function(w, i){
-        var acc = (i === mid && /[A-Za-zÀ-ÿ]/.test(w)) ? ' accent' : '';
-        return '<span class="wmask"><span class="wword' + acc + '">' + w + '</span></span>';
-      }).join(' ');
-    }
+    /* --- العنوان: التقسيم كيوقع في splitHeroTitle() (برا init) باش يخدم بلا GSAP ويتعاود بعد الترجمة --- */
+    splitHeroTitle();
     var tl = gsap.timeline({defaults:{ease:'power3.out'}});
     tl.from('.hero-media .bg', {scale:1.12, transformOrigin:'6% 10%', duration:1.8, ease:'power2.out'}, 0)
       .from('.hero-tag', {y:24, opacity:0, duration:.8}, .15)
