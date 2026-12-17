@@ -1,0 +1,63 @@
+name: Site update 3 2026-12-17
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply final fixes
+        run: |
+          python3 - <<'PY'
+          import re, collections
+          from pathlib import Path
+          stats = collections.Counter()
+          partner = {
+              'ar': 'بناء وإصلاح الفيلات والفيرمات في كل المغرب — مقرنا الرباط أكدال. ضمان سنة واحدة ومعاينات مجانية في 6 و12 شهراً، وdevis مكتوب ومفصّل قبل بداية الأشغال.',
+              'fr': 'Construction et rénovation de villas et fermes dans tout le Maroc — basés à Rabat Agdal. Garantie d’un an, inspections gratuites à 6 et 12 mois, et devis écrit détaillé avant le début des travaux.',
+              'en': 'Villa and farm construction and renovation across Morocco — based in Rabat Agdal. One-year guarantee, free inspections at 6 and 12 months, and a detailed written devis before work begins.'}
+          reps = [
+              ('"hp_partner": "شريكك لمشاريع البناء والإصلاح في المغرب."', '"hp_partner": "' + partner['ar'] + '"'),
+              ('"hp_partner": "Votre partenaire pour vos projets de construction et de rénovation au Maroc."', '"hp_partner": "' + partner['fr'] + '"'),
+              ('"hp_partner": "Your partner for construction and renovation projects in Morocco."', '"hp_partner": "' + partner['en'] + '"'),
+              ('"hp_quote_btn": "اطلب devis"', '"hp_quote_btn": "احسب الثمن واطلب devis"'),
+              ('"hp_quote_btn": "Demander un devis"', '"hp_quote_btn": "Estimer et demander un devis"'),
+              ('"hp_quote_btn": "Request a quote"', '"hp_quote_btn": "Estimate & request a quote"')]
+          for name in ('index.html', 'index-fr.html', 'index-en.html'):
+              p = Path(name); s = p.read_text(encoding='utf-8'); orig = s
+              for a, b in reps:
+                  stats['partner'] += s.count(a); s = s.replace(a, b)
+              if s != orig: p.write_text(s, encoding='utf-8')
+          p = Path('packs-batiment-maroc.html'); s = p.read_text(encoding='utf-8')
+          s, n = re.subn(r'style="padding:\.55rem \.8rem;background:#f4f1e8;border-radius:10px"', 'style="padding:.55rem .8rem;background:#f4f1e8;border-radius:10px;color:#123524;font-weight:600"', s); stats['price_color'] += n
+          s, n = re.subn(r'<a class="btn-gold" href="https://wa\.me/212661841633"', '<a class="btn-gold" style="display:inline-block;margin-top:.4rem;padding:.8rem 1.6rem;border-radius:999px;background:#C9A227;color:#123524;font-weight:800;text-decoration:none" href="https://wa.me/212661841633"', s, count=1); stats['price_cta'] += n
+          p.write_text(s, encoding='utf-8')
+          for name in ('index-3dfix.html', 'index-3dv2.html'):
+              p = Path(name)
+              if not p.exists(): continue
+              s = p.read_text(encoding='utf-8'); orig = s
+              for pat in (r'(<ul[^>]*class="[^"]*nav-links[^"]*"[^>]*>)(.*?)(</ul>)', r'(<div[^>]*class="[^"]*mobile-menu[^"]*"[^>]*>)(.*?)(</div>)'):
+                  def repl(m):
+                      inner = m.group(2)
+                      if 'referencements.html' in inner: return m.group(0)
+                      anchor = '<a href="referencements.html" data-i18n="nav_refs">مراجعنا</a>'
+                      if '<li>' in inner: anchor = '<li>' + anchor + '</li>'
+                      inner2, n = re.subn(r'(<li>\s*<a [^>]*>[^<]*DEVIS[^<]*</a>\s*</li>)', anchor + r'\1', inner, count=1, flags=re.S)
+                      if n == 0:
+                          inner2, n = re.subn(r'(<a [^>]*>[^<]*DEVIS[^<]*</a>)', anchor + r'\1', inner, count=1)
+                      stats['nav3d'] += n
+                      return m.group(1) + inner2 + m.group(3)
+                  s = re.sub(pat, repl, s, flags=re.S)
+              if s != orig: p.write_text(s, encoding='utf-8')
+          print('STATS', dict(stats))
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/site-update3-20261217.yml
+          git add -A
+          git diff --cached --stat | tail -5
+          git commit -m "Accueil: sous-titre villas/fermes et garantie; prix unitaires lisibles; menu références pages 3D"
+          git push
