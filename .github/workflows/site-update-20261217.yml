@@ -1,0 +1,144 @@
+name: Site update 2026-12-17
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply site improvements
+        run: |
+          python3 - <<'PY'
+          import re, collections
+          from pathlib import Path
+          stats = collections.Counter()
+          labels = {'ar': 'مراجعنا', 'fr': 'Nos références', 'en': 'Our references'}
+          def lang_of(s, name):
+              m = re.search(r'<html[^>]*lang="(ar|fr|en)"', s)
+              if m: return m.group(1)
+              if name.endswith('-fr.html'): return 'fr'
+              if name.endswith('-en.html'): return 'en'
+              return 'ar'
+          def add_dict(s):
+              if re.search(r'nav_refs\s*:', s): return s
+              reps = [
+                  ('nav_library:"المكتبة",', 'nav_library:"المكتبة",nav_refs:"مراجعنا",'),
+                  ('nav_library:"Bibliothèque",', 'nav_library:"Bibliothèque",nav_refs:"Nos références",'),
+                  ('nav_library:"Library",', 'nav_library:"Library",nav_refs:"Our references",'),
+                  ('"nav_library": "المكتبة",', '"nav_library": "المكتبة", "nav_refs": "مراجعنا",'),
+                  ('"nav_library": "Bibliothèque",', '"nav_library": "Bibliothèque", "nav_refs": "Nos références",'),
+                  ('"nav_library": "Library",', '"nav_library": "Library", "nav_refs": "Our references",'),
+              ]
+              for a, b in reps:
+                  n = s.count(a); s = s.replace(a, b); stats['dict'] += n
+              return s
+          def segment(s, pattern, kind, label):
+              def repl(m):
+                  inner = m.group(2)
+                  if 'referencements.html' in inner:
+                      inner, n = re.subn(r'<a href="referencements\.html">[^<]*</a>', '<a href="referencements.html" data-i18n="nav_refs">' + label + '</a>', inner)
+                      stats['menu_fix'] += n
+                  else:
+                      anchor = '<a href="referencements.html" data-i18n="nav_refs">' + label + '</a>'
+                      n = 0
+                      if kind == 'desktop':
+                          inner, n = re.subn(r'(<li>\s*<a href="bibliotheque\.html"[^>]*>.*?</a>\s*</li>)', r'\1<li>' + anchor + '</li>', inner, count=1, flags=re.S)
+                      if n == 0 and kind in ('desktop', 'mobile'):
+                          inner, n = re.subn(r'(<a href="bibliotheque\.html"[^>]*>.*?</a>)', r'\1' + anchor, inner, count=1, flags=re.S)
+                      if kind == 'topbar':
+                          inner, n = re.subn(r'(<a href="marches-publics\.html"[^>]*>.*?</a>)', r'\1<a href="referencements.html">مراجعنا</a>', inner, count=1, flags=re.S)
+                      stats[kind] += n
+                  return m.group(1) + inner + m.group(3)
+              return re.sub(pattern, repl, s, flags=re.S)
+          new_title = {
+              'ar': 'بناء وإصلاح الفيلات والفيرمات — مقرنا الرباط أكدال، والمشاريع في كل المغرب | Almmich Group',
+              'fr': 'Construction et rénovation de villas et fermes au Maroc — basés à Rabat Agdal | Almmich Group',
+              'en': 'Villa and farm construction and renovation in Morocco — based in Rabat Agdal | Almmich Group'}
+          new_partner = {
+              'ar': 'بناء وإصلاح الفيلات والفيرمات في كل المغرب — مقرنا الرباط أكدال. ضمان سنة واحدة ومعاينات مجانية في 6 و12 شهراً، وdevis مكتوب ومفصّل قبل بداية الأشغال.',
+              'fr': 'Construction et rénovation de villas et fermes dans tout le Maroc — basés à Rabat Agdal. Garantie d’un an, inspections gratuites à 6 et 12 mois, et devis écrit détaillé avant le début des travaux.',
+              'en': 'Villa and farm construction and renovation across Morocco — based in Rabat Agdal. One-year guarantee, free inspections at 6 and 12 months, and a detailed written devis before work begins.'}
+          home_reps = [
+              ('بناء وإصلاح الفيلات والمنازل — الدار البيضاء والرباط | Almmich Group', new_title['ar']),
+              ('Almmich Group — Construction et rénovation de villas et maisons au Maroc | Rabat, Casablanca, Kénitra', new_title['fr']),
+              ('Almmich Group — Villa & Home Construction and Renovation in Morocco | Rabat, Casablanca, Kénitra', new_title['en']),
+              ('شريككم الموثوق في البناء والإصلاح بالمغرب', new_partner['ar']),
+              ('Votre partenaire de confiance en construction et rénovation au Maroc', new_partner['fr']),
+              ('Your trusted partner in construction and renovation in Morocco', new_partner['en']),
+              ('hp_quote_btn:"اطلب devis"', 'hp_quote_btn:"احسب الثمن واطلب devis"'),
+              ('hp_quote_btn:"Demander un devis"', 'hp_quote_btn:"Estimer et demander un devis"'),
+              ('hp_quote_btn:"Request a quote"', 'hp_quote_btn:"Estimate & request a quote"')]
+          quote_label = {'ar': 'احسب الثمن واطلب devis', 'fr': 'Estimer et demander un devis', 'en': 'Estimate & request a quote'}
+          unit = {
+           'ar': {'pk_u_title': 'أثمنة الوحدة المنشورة', 'pk_u_intro': 'أثمنة وحدة واضحة قبل طلب devis. الثمن النهائي يُؤكَّد في devis مكتوب ومفصّل بعد المعاينة، ومقرّنا الرباط أكدال والمشاريع في كل المغرب.', 'pk_u1': 'الصباغة: من 30 درهم/م²', 'pk_u2': 'العزل المائي: من 200 درهم/م²', 'pk_u3': 'الجبس والأسقف المستعارة: من 150 درهم/م²', 'pk_u4': 'الكوزينات: 4 500 درهم/متر طولي', 'pk_u5': 'تكسية الجدران: 1 800 درهم/م²', 'pk_u6': 'الأبواب: 2 800 درهم/م²', 'pk_u7': 'الدريسينج: 29 000 درهم', 'pk_u8': 'خزانة الملابس: 28 000 درهم', 'pk_u9': 'المكتبة: 11 000 درهم', 'pk_u10': 'وحدة التلفاز بالتكسية: 9 000 درهم', 'pk_u11': 'البناء الخام: ÉCO 1 700 / MOYEN 2 000 / HAUT 2 500 درهم/م² (±15%)', 'pk_u12': 'السباكة والكهرباء: حسب المشروع بعد المعاينة', 'pk_u13': 'ضمان سنة واحدة + معاينات مجانية في 6 و12 شهراً', 'pk_u_cta': 'اطلب devis عبر واتساب: 0661841633'},
+           'fr': {'pk_u_title': 'Prix unitaires publiés', 'pk_u_intro': 'Des prix unitaires clairs avant de demander un devis. Le prix final est confirmé dans un devis écrit et détaillé après visite ; nous sommes basés à Rabat Agdal et intervenons dans tout le Maroc.', 'pk_u1': 'Peinture : à partir de 30 MAD/m²', 'pk_u2': 'Étanchéité : à partir de 200 MAD/m²', 'pk_u3': 'Plâtre et faux plafonds : à partir de 150 MAD/m²', 'pk_u4': 'Cuisines : 4 500 MAD/mètre linéaire', 'pk_u5': 'Habillage de murs : 1 800 MAD/m²', 'pk_u6': 'Portes : 2 800 MAD/m²', 'pk_u7': 'Dressing : 29 000 MAD', 'pk_u8': 'Armoire : 28 000 MAD', 'pk_u9': 'Bibliothèque : 11 000 MAD', 'pk_u10': 'Meuble TV avec habillage : 9 000 MAD', 'pk_u11': 'Gros œuvre : ÉCO 1 700 / MOYEN 2 000 / HAUT 2 500 MAD/m² (±15 %)', 'pk_u12': 'Plomberie et électricité : selon le projet, après visite', 'pk_u13': 'Garantie d’un an + inspections gratuites à 6 et 12 mois', 'pk_u_cta': 'Demander un devis sur WhatsApp : 0661841633'},
+           'en': {'pk_u_title': 'Published unit prices', 'pk_u_intro': 'Clear unit prices before you request a devis. The final price is confirmed in a detailed written devis after a visit; we are based in Rabat Agdal and work across Morocco.', 'pk_u1': 'Painting: from 30 MAD/m²', 'pk_u2': 'Waterproofing: from 200 MAD/m²', 'pk_u3': 'Plaster and false ceilings: from 150 MAD/m²', 'pk_u4': 'Kitchens: 4,500 MAD/linear metre', 'pk_u5': 'Wall cladding: 1,800 MAD/m²', 'pk_u6': 'Doors: 2,800 MAD/m²', 'pk_u7': 'Dressing room: 29,000 MAD', 'pk_u8': 'Wardrobe: 28,000 MAD', 'pk_u9': 'Bookcase: 11,000 MAD', 'pk_u10': 'TV unit with cladding: 9,000 MAD', 'pk_u11': 'Shell construction: ÉCO 1,700 / MOYEN 2,000 / HAUT 2,500 MAD/m² (±15%)', 'pk_u12': 'Plumbing and electrics: per project, after a visit', 'pk_u13': 'One-year guarantee + free inspections at 6 and 12 months', 'pk_u_cta': 'Request a devis on WhatsApp: 0661841633'}}
+          def packs(s):
+              if 'pk_u_title' not in s:
+                  for lang, entries in unit.items():
+                      anchor = '"nav_refs": "' + labels[lang] + '",'
+                      if anchor in s:
+                          ins = anchor + ' ' + ', '.join('"' + k + '": "' + v + '"' for k, v in entries.items()) + ','
+                          s = s.replace(anchor, ins, 1); stats['packs_dict'] += 1
+              if 'id="prix-unitaires"' not in s:
+                  rows = ''.join('<li style="padding:.55rem .8rem;background:#f4f1e8;border-radius:10px" data-i18n="pk_u' + str(i) + '">' + unit['ar']['pk_u' + str(i)] + '</li>' for i in range(1, 14))
+                  card = ('<div class="card reveal" id="prix-unitaires" style="margin-top:1.1rem"><h3 data-i18n="pk_u_title">' + unit['ar']['pk_u_title'] + '</h3>'
+                          '<p data-i18n="pk_u_intro">' + unit['ar']['pk_u_intro'] + '</p>'
+                          '<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.5rem 1.5rem;list-style:none;padding:0;margin:1rem 0">' + rows + '</ul>'
+                          '<a class="btn-gold" href="https://wa.me/212661841633" target="_blank" rel="noopener" data-i18n="pk_u_cta">' + unit['ar']['pk_u_cta'] + '</a></div>')
+                  anchor = '<div class="card reveal" style="margin-top:1.1rem;border:2px solid #C9A227">'
+                  assert anchor in s, 'packs anchor not found'
+                  s = s.replace(anchor, card + anchor, 1); stats['packs_card'] += 1
+              return s
+          changed, no_menu = [], []
+          for p in sorted(Path('.').rglob('*.html')):
+              if '.github' in p.parts or 'preview-immersive' in p.parts: continue
+              orig = p.read_text(encoding='utf-8'); s = orig
+              label = labels[lang_of(s, p.name)]
+              s = add_dict(s)
+              s = segment(s, r'(<ul[^>]*class="[^"]*nav-links[^"]*"[^>]*>)(.*?)(</ul>)', 'desktop', label)
+              s = segment(s, r'(<div[^>]*class="[^"]*mobile-menu[^"]*"[^>]*>)(.*?)(</div>)', 'mobile', label)
+              s = segment(s, r'(<div[^>]*class="topbar"[^>]*>)(.*?)(</div>)', 'topbar', label)
+              s, n = re.subn(r'preHide [0-9.]+s [0-9.]+s', 'preHide .5s .9s', s); stats['preloader'] += n
+              for a, b in [('Finitions', 'Prestations'), ('finitions', 'prestations'), ('Finition', 'Prestation'), ('finition', 'prestation'), ('التشطيبات', 'أعمال الإصلاح'), ('تشطيبات', 'أعمال إصلاح'), ('التشطيب', 'الإصلاح'), ('تشطيب', 'إصلاح')]:
+                  stats['forbidden'] += s.count(a); s = s.replace(a, b)
+              if p.name in ('index.html', 'index-fr.html', 'index-en.html'):
+                  lang = {'index.html': 'ar', 'index-fr.html': 'fr', 'index-en.html': 'en'}[p.name]
+                  for a, b in home_reps: s = s.replace(a, b)
+                  s = re.sub(r'<title>.*?</title>', '<title>' + new_title[lang] + '</title>', s, count=1, flags=re.S)
+                  s = re.sub(r'(data-i18n="hp_partner">)[^<]*(</[^>]+>)', r'\g<1>' + new_partner[lang] + r'\g<2>', s, count=1)
+                  s = re.sub(r'(data-i18n="hp_quote_btn">)[^<]*(</a>)', r'\g<1>' + quote_label[lang] + r'\g<2>', s, count=1)
+                  s, n = re.subn(r'class="hero-wa-link"', 'class="hero-wa-link" style="display:inline-block;margin-top:1.1rem;padding:.85rem 1.7rem;border:2px solid #25D366;border-radius:999px;background:rgba(37,211,102,.16);font-weight:700;text-decoration:none"', s, count=1)
+                  stats['hero_wa'] += n
+              if p.name == 'packs-batiment-maroc.html': s = packs(s)
+              if s != orig:
+                  p.write_text(s, encoding='utf-8'); changed.append(str(p))
+              if '<nav' in s and 'referencements.html' not in s: no_menu.append(str(p))
+          for p in sorted(Path('.').glob('*')):
+              if p.suffix in ('.json', '.txt', '.xml', '.md') and p.is_file():
+                  orig = p.read_text(encoding='utf-8'); s = orig
+                  for a, b in [('Finitions', 'Prestations'), ('finitions', 'prestations'), ('Finition', 'Prestation'), ('finition', 'prestation'), ('التشطيبات', 'أعمال الإصلاح'), ('تشطيبات', 'أعمال إصلاح'), ('التشطيب', 'الإصلاح'), ('تشطيب', 'إصلاح')]:
+                      stats['forbidden'] += s.count(a); s = s.replace(a, b)
+                  if s != orig:
+                      p.write_text(s, encoding='utf-8'); changed.append(str(p))
+          idx = Path('index.html').read_text(encoding='utf-8')
+          assert idx.count('referencements.html') >= 2 and 'data-i18n="nav_refs"' in idx
+          pk = Path('packs-batiment-maroc.html').read_text(encoding='utf-8')
+          assert 'id="prix-unitaires"' in pk and '4 500' in pk and 'pk_u_title' in pk
+          for name in changed:
+              t = Path(name).read_text(encoding='utf-8')
+              assert 'finition' not in t.lower() and 'تشطيب' not in t, name
+          print('STATS', dict(stats))
+          print('CHANGED', len(changed))
+          print('NO_REFS_LINK_WITH_NAV', no_menu)
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/site-update-20261217.yml
+          git add -A
+          git diff --cached --stat | tail -5
+          git commit -m "Menu Nos références partout, accueil clarifié, prix unitaires, préchargeur raccourci"
+          git push
