@@ -2,10 +2,10 @@
 (function(){
 "use strict";
 var lang=(document.documentElement.lang||"ar").slice(0,2);
-var L={ar:{wa:"واتساب — طلب devis",est:"المقدّر الفوري",msg:"السلام، بغيت devis لمشروع بناء/إصلاح.",estUrl:"/estimateur.html",bar:"تواصل سريع",top:"رجوع للأعلى"},
-fr:{wa:"WhatsApp — devis",est:"Estimateur instantané",msg:"Bonjour, je souhaite un devis pour un projet de construction/rénovation.",estUrl:"/estimateur-fr.html",bar:"Contact rapide",top:"Haut de page"},
-en:{wa:"WhatsApp — get a quote",est:"Instant estimator",msg:"Hello, I would like a quote for a construction/renovation project.",estUrl:"/estimateur-en.html",bar:"Quick contact",top:"Back to top"}}[lang]||null;
-if(!L)L={wa:"WhatsApp — devis",est:"Estimateur",msg:"Bonjour, je souhaite un devis.",estUrl:"/estimateur-fr.html",bar:"Contact rapide",top:"Haut de page"};
+var L={ar:{wa:"واتساب — طلب devis",est:"المقدّر الفوري",msg:"السلام Almmich Group، بغيت devis. المدينة: … / المساحة تقريباً: … / مرحلة المشروع: …",estUrl:"/estimateur.html",bar:"تواصل سريع",top:"رجوع للأعلى"},
+fr:{wa:"WhatsApp — devis",est:"Estimateur instantané",msg:"Bonjour Almmich Group, je souhaite un devis. Ville : … / Surface approx. : … / Étape du projet : …",estUrl:"/estimateur-fr.html",bar:"Contact rapide",top:"Haut de page"},
+en:{wa:"WhatsApp — get a quote",est:"Instant estimator",msg:"Hello Almmich Group, I would like a quote. City: … / Approx. area: … / Project stage: …",estUrl:"/estimateur-en.html",bar:"Quick contact",top:"Back to top"}}[lang]||null;
+if(!L)L={wa:"WhatsApp — devis",est:"Estimateur",msg:"Bonjour Almmich Group, je souhaite un devis. Ville : … / Surface approx. : … / Étape du projet : …",estUrl:"/estimateur-fr.html",bar:"Contact rapide",top:"Haut de page"};
 function ev(name){if(typeof gtag==="function")gtag("event",name,{page_path:location.pathname});}
 document.addEventListener("click",function(e){
  var a=e.target.closest&&e.target.closest("a");if(!a)return;
