@@ -1,0 +1,10 @@
+/* Almmich Group — couche 2027 : conversion mobile, sans toucher au design existant */
+.ag2027-bar{position:fixed;left:0;right:0;bottom:0;z-index:99990;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(11,61,46,.97);box-shadow:0 -4px 18px rgba(0,0,0,.25);font-family:inherit}
+.ag2027-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;text-align:center}
+.ag2027-wa{background:#25d366;color:#06351f}
+.ag2027-est{background:#c9a227;color:#0b3d2e}
+.ag2027-top{position:fixed;bottom:76px;inset-inline-end:14px;z-index:99989;width:44px;height:44px;border-radius:50%;border:0;background:#0b3d2e;color:#c9a227;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.ag2027-top.on{opacity:1;pointer-events:auto}
+@media(max-width:820px){.ag2027-bar{display:flex}body{padding-bottom:72px}}
+@media(min-width:821px){.ag2027-top{bottom:18px}}
+@media(prefers-reduced-motion:reduce){.ag2027-top{transition:none}}
