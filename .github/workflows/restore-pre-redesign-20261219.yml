@@ -1,0 +1,34 @@
+name: restore-pre-redesign-20261219
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/restore-pre-redesign-20261219.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Restore tree to d9d3f1c
+        run: |
+          set -euo pipefail
+          TARGET="d9d3f1c6f9821a95596b9ee0d7deae28571242f8"
+          EXPECTED_TREE="3b02dbd8f0b00cded45b94f01aa4c1f7317e92f9"
+          EXPECTED_PARENT="cb1504bf9bb944aa7d8a797379b7560016bfd8bb"
+          test "$(git rev-parse HEAD^)" = "$EXPECTED_PARENT"
+          git cat-file -e "$TARGET^{commit}"
+          test "$(git rev-parse "$TARGET^{tree}")" = "$EXPECTED_TREE"
+          git merge-base --is-ancestor "$TARGET" HEAD
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git read-tree --reset -u "$TARGET"
+          test "$(git write-tree)" = "$EXPECTED_TREE"
+          git status --short
+          git commit -m "Restore site to pre-redesign state (before 2026-12-17 redesign)" -m "Tree restored literally to d9d3f1c6f9821a95596b9ee0d7deae28571242f8 (Restore corrected portfolio PDF (fix 404), 2026-12-17T13:06:55Z). New commit on main, no force-push, history preserved. Owner order 2026-12-19."
+          test "$(git rev-parse "HEAD^{tree}")" = "$EXPECTED_TREE"
+          git push origin HEAD:main
