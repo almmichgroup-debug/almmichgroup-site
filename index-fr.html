@@ -2442,11 +2442,11 @@ window.addEventListener('load',function(){var started=false;function start(){if(
     if (!a) return;
     var href = a.getAttribute("href") || "";
     if (href.indexOf("wa.me") !== -1) track("whatsapp_click", a);
-    else if (href.indexOf("tel:") === 0) track("call_click", a);
+    else if (href.indexOf("tel:") === 0) track("phone_click", a);
     else if (href === "#devis") track("devis_click", a);
   }, true);
   var f = document.getElementById("devisForm");
-  if (f) f.addEventListener("submit", function(){ track("devis_submit"); });
+  if (f) f.addEventListener("submit", function(){ var c=document.getElementById("fCity"),p=document.getElementById("fPhone"); if(c&&!c.value)return; if(p&&!p.value.trim())return; if(typeof gtag==="function")gtag("event","devis_submit",{transport_type:"beacon",page_path:location.pathname,source:"devis_form"}); });
 })();
 </script><style>#ag-review-pop{position:fixed;inset:0;background:rgba(6,32,24,.55);display:none;align-items:center;justify-content:center;z-index:9999;padding:1rem}
 #ag-review-pop.open{display:flex}
@@ -4004,4 +4004,6 @@ window.addEventListener("load", function(){
     return true;
   }
 })();
-</script></body></html>
+</script><script>/* form_start — une seule fois, au premier focus dans le formulaire devis/estimateur */
+(function(){var done=false;function fs(){if(done)return;done=true;if(typeof gtag==='function')gtag('event','form_start',{transport_type:'beacon',page_path:location.pathname});}
+['devisForm','estLeadForm'].forEach(function(id){var f=document.getElementById(id);if(f)f.addEventListener('focusin',fs);});})();</script></body></html>
