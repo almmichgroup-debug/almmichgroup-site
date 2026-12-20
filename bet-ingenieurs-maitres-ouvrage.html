@@ -1548,7 +1548,7 @@ document.addEventListener('click', function(e){
   var a = e.target.closest('a'); if(!a || typeof gtag !== 'function') return;
   var h = a.getAttribute('href') || '';
   if(h.indexOf('wa.me') > -1) gtag('event', 'whatsapp_click', {transport_type:'beacon'});
-  else if(h.indexOf('tel:') === 0) gtag('event', 'call_click', {transport_type:'beacon'});
+  else if(h.indexOf('tel:') === 0) gtag('event', 'phone_click', {transport_type:'beacon'});
   else if(h.indexOf('#devis') > -1) gtag('event', 'devis_click', {transport_type:'beacon'});
 });
 setLang('ar'); /* langfix 2026-12-05 (q111): page language always wins on load; switcher choice applies in-session and is saved for same-language pages */
@@ -1563,11 +1563,11 @@ setLang('ar'); /* langfix 2026-12-05 (q111): page language always wins on load; 
     if (!a) return;
     var href = a.getAttribute("href") || "";
     if (href.indexOf("wa.me") !== -1) track("whatsapp_click", a);
-    else if (href.indexOf("tel:") === 0) track("call_click", a);
+    else if (href.indexOf("tel:") === 0) track("phone_click", a);
     else if (href === "#devis") track("devis_click", a);
   }, true);
   var f = document.getElementById("devisForm");
-  if (f) f.addEventListener("submit", function(){ track("devis_submit"); });
+  if (f) f.addEventListener("submit", function(){ var c=document.getElementById("fCity"),p=document.getElementById("fPhone"); if(c&&!c.value)return; if(p&&!p.value.trim())return; if(typeof gtag==="function")gtag("event","devis_submit",{transport_type:"beacon",page_path:location.pathname,source:"devis_form"}); });
 })();
 </script>
 <style>
