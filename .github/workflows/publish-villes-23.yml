@@ -1,0 +1,31 @@
+name: publish-villes-23
+on:
+  push:
+    paths: ['publish-villes-23.zip']
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack 23 files to repo root
+        run: |
+          set -e
+          rm -rf /tmp/unpack && mkdir -p /tmp/unpack
+          unzip -o publish-villes-23.zip -d /tmp/unpack
+          count=$(find /tmp/unpack/files -maxdepth 1 -type f | wc -l)
+          echo "count=$count"
+          test "$count" -eq 23
+          test ! -e /tmp/unpack/files/index.html
+          test ! -e /tmp/unpack/files/llms.txt
+          ls -1 /tmp/unpack/files
+          cp /tmp/unpack/files/* .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in /tmp/unpack/files/*; do git add -- "$(basename "$f")"; done
+          git status --short
+          if git diff --cached --name-status | grep -E '^D'; then echo "Refusing deletions"; exit 1; fi
+          if git diff --cached --name-only | grep -Ex 'index.html|llms.txt'; then echo "Refusing index/llms"; exit 1; fi
+          git commit -m "Publish 23 city pages + sitemap (Anfa/Palmeraie/Harhoura/Mohammedia, 14 updated cities)"
+          git push
