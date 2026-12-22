@@ -1,0 +1,35 @@
+name: Publish 88 HTML files
+on:
+  push:
+    branches: [main]
+    paths: ["publish-88.zip"]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack 88 HTML files to repository root
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/p88 && mkdir -p /tmp/p88
+          unzip -q publish-88.zip -d /tmp/p88
+          echo "Archive contents:"
+          find /tmp/p88 -type f | sort
+          test -d /tmp/p88/files
+          count=$(find /tmp/p88/files -maxdepth 1 -type f | wc -l)
+          echo "File count in files/: $count"
+          test "$count" -eq 88
+          nonhtml=$(find /tmp/p88/files -maxdepth 1 -type f ! -name '*.html' | wc -l)
+          echo "Non-HTML files: $nonhtml"
+          test "$nonhtml" -eq 0
+          cp /tmp/p88/files/*.html ./
+          rm publish-88.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git diff --cached --stat
+          git commit -m "إصلاح تناقض «مجاني»/devis 600 + روابط داخلية وثقة + سلاسة الزائر (88 ملف HTML)"
+          git push
