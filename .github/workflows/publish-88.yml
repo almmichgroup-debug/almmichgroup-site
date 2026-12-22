@@ -1,5 +1,6 @@
 name: Publish 88 HTML files
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: ["publish-88.zip"]
@@ -10,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack 88 HTML files to repository root
+      - name: Unpack 88 HTML files preserving paths
         run: |
           set -euo pipefail
           rm -rf /tmp/p88 && mkdir -p /tmp/p88
@@ -18,18 +19,23 @@ jobs:
           echo "Archive contents:"
           find /tmp/p88 -type f | sort
           test -d /tmp/p88/files
-          count=$(find /tmp/p88/files -maxdepth 1 -type f | wc -l)
-          echo "File count in files/: $count"
+          count=$(find /tmp/p88/files -type f | wc -l)
+          rootcount=$(find /tmp/p88/files -maxdepth 1 -type f | wc -l)
+          echo "Total files in files/: $count (root level: $rootcount)"
           test "$count" -eq 88
-          nonhtml=$(find /tmp/p88/files -maxdepth 1 -type f ! -name '*.html' | wc -l)
+          nonhtml=$(find /tmp/p88/files -type f ! -name '*.html' | wc -l)
           echo "Non-HTML files: $nonhtml"
           test "$nonhtml" -eq 0
-          cp /tmp/p88/files/*.html ./
-          rm publish-88.zip
+          cp -r /tmp/p88/files/. ./
+          test -f preview-immersive/index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
+          echo "Staged changes:"
           git status --short
           git diff --cached --stat
+          deleted=$(git diff --cached --name-only --diff-filter=D | wc -l)
+          echo "Deleted files: $deleted"
+          test "$deleted" -eq 0
           git commit -m "إصلاح تناقض «مجاني»/devis 600 + روابط داخلية وثقة + سلاسة الزائر (88 ملف HTML)"
           git push
