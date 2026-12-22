@@ -1,0 +1,40 @@
+name: publish-villes2-7
+on:
+  push:
+    paths: ['publish-villes2-7.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        run: |
+          set -euo pipefail
+          test -f publish-villes2-7.zip
+          rm -rf /tmp/pkg && mkdir -p /tmp/pkg
+          unzip -o publish-villes2-7.zip -d /tmp/pkg
+          test -d /tmp/pkg/files
+          count=$(find /tmp/pkg/files -maxdepth 1 -type f | wc -l)
+          total=$(find /tmp/pkg -type f | wc -l)
+          echo "files=$count total=$total"
+          find /tmp/pkg/files -maxdepth 1 -type f -printf '%f\n' | sort
+          test "$count" -eq 7
+          test "$total" -eq 7
+          test "$(find /tmp/pkg/files -mindepth 1 -type d | wc -l)" -eq 0
+          test ! -e /tmp/pkg/files/index.html
+          test ! -e /tmp/pkg/files/llms.txt
+          cp /tmp/pkg/files/* .
+          rm publish-villes2-7.zip
+          rm .github/workflows/publish-villes2-7.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --name-status
+          bad=$(git diff --cached --name-status | awk '$1=="D" && $2!="publish-villes2-7.zip" && $2!=".github/workflows/publish-villes2-7.yml"' || true)
+          if [ -n "$bad" ]; then echo "Forbidden deletions: $bad"; exit 1; fi
+          if git diff --cached --name-only | grep -E '^(index\.html|llms\.txt)$'; then echo "Forbidden index/llms change"; exit 1; fi
+          git diff --cached --stat
+          git commit -m "Publish villes2 7 files"
+          git push
