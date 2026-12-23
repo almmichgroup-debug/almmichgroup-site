@@ -1773,7 +1773,7 @@ function estUnlock(){
   det.style.display = 'block';
   estRenderDetail();
   document.getElementById('estWa').href = estMsg();
-  if(!EST_SUBMITTED){ EST_SUBMITTED = true; if(typeof gtag === 'function') gtag('event', 'devis_submit', { transport_type: 'beacon', page_path: location.pathname, source: 'estimator' }); }
+  if(!EST_SUBMITTED){ EST_SUBMITTED = true; if(typeof gtag === 'function') gtag('event', 'devis_submit', { transport_type: 'beacon', page_path: location.pathname, source: 'estimator' }); gtag('event','estimator_submit',{transport_type:'beacon',page_path:location.pathname,source:'estimator'}); }
   det.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 document.getElementById('estLeadForm').addEventListener('submit', function(e){ e.preventDefault(); estUnlock(); });
