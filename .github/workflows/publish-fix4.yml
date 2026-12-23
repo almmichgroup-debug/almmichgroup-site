@@ -1,0 +1,32 @@
+name: Publish homepage fix4
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["publish-fix4-2026-12-23.zip"]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace index.html only and clean up
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/fix4
+          mkdir -p /tmp/fix4
+          unzip -q publish-fix4-2026-12-23.zip -d /tmp/fix4
+          find /tmp/fix4 -type f | sort
+          count=$(find /tmp/fix4 -type f -name index.html | wc -l)
+          test "$count" -eq 1
+          src=$(find /tmp/fix4 -type f -name index.html)
+          test -s "$src"
+          cp "$src" ./index.html
+          rm publish-fix4-2026-12-23.zip .github/workflows/publish-fix4.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Correction page accueil fix4 : titre FR EN AR"
+          git push
