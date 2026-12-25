@@ -1,0 +1,53 @@
+name: Publish reels 2026-12-25
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'publish-reels-2026-12-25.zip'
+      - '.github/workflows/publish-reels-2026-12-25.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack package at repository root and commit
+        run: |
+          set -euo pipefail
+          test -f publish-reels-2026-12-25.zip
+          rm -rf /tmp/pkg
+          mkdir -p /tmp/pkg
+          unzip -q -o publish-reels-2026-12-25.zip -d /tmp/pkg
+          src=/tmp/pkg
+          if [ -d /tmp/pkg/files ]; then src=/tmp/pkg/files; fi
+          echo "source=$src"
+          find "$src" -type f | sort
+          total=$(find "$src" -type f | wc -l)
+          rootfiles=$(find "$src" -maxdepth 1 -type f | wc -l)
+          html=$(find "$src" -maxdepth 1 -type f -name '*.html' | wc -l)
+          echo "total=$total rootfiles=$rootfiles html=$html"
+          test "$total" -eq 118
+          test "$rootfiles" -eq 118
+          test "$html" -eq 117
+          test -f "$src/llms.txt"
+          echo "devis600_matches:"
+          grep -R -l '600' "$src" --include='*.html' | head -20 || true
+          echo "whatsapp_matches_count:"
+          grep -R -i 'wa.me\|whatsapp' "$src" --include='*.html' | wc -l || true
+          echo "forbidden_arabic_count:"
+          grep -R 'تشطيب' "$src" | wc -l || true
+          echo "forbidden_finite_count:"
+          grep -R -i 'finitions' "$src" | wc -l || true
+          cp -a "$src"/. .
+          rm publish-reels-2026-12-25.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          deleted=$(git diff --cached --name-only --diff-filter=D)
+          echo "deleted=$deleted"
+          test "$deleted" = "publish-reels-2026-12-25.zip"
+          git commit -m "Publish reels update 2026-12-25 (117 HTML + llms.txt)"
+          git push origin HEAD:main
