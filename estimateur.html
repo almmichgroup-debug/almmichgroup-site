@@ -1330,6 +1330,10 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <link rel="preconnect" href="https://wa.me">
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1055143415081924');fbq('track','PageView');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a&&window.fbq)fbq('track','Contact');});</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1055143415081924&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head><body>
 <!-- ===== BEGIN page-transition — ستار التنقل السلس بين الصفحات · يُنسخ كما هو (CSS + HTML + JS) مباشرة بعد وسم <body> في أي صفحة ===== -->
 <style id="pt-css">
@@ -1824,4 +1828,28 @@ setTimeout(function(){if(window.scrollY>600)show();},60000);
 <!-- internal-links-q183 --><section dir="rtl" style="max-width:900px;margin:40px auto;padding:24px;text-align:center"><h2 style="color:#fff;font-size:1.4rem;margin-bottom:14px">أدوات أخرى مجانية</h2><a href="outils.html" style="display:inline-block;margin:6px;padding:10px 22px;border:1px solid #c9a227;border-radius:999px;color:#c9a227;text-decoration:none;font-weight:700">حاسبات البناء: خرسانة، صباغة، كارلاج</a></section>
 <script>/* form_start — une seule fois, au premier focus dans le formulaire devis/estimateur */
 (function(){var done=false;function fs(){if(done)return;done=true;if(typeof gtag==='function')gtag('event','form_start',{transport_type:'beacon',page_path:location.pathname});}
-['devisForm','estLeadForm'].forEach(function(id){var f=document.getElementById(id);if(f)f.addEventListener('focusin',fs);});})();</script></body></html>
+['devisForm','estLeadForm'].forEach(function(id){var f=document.getElementById(id);if(f)f.addEventListener('focusin',fs);});})();</script>
+<section id="estimateur-villa" dir="rtl" style="max-width:720px;margin:2rem auto;padding:1.2rem;border:2px solid #0B3D2E;border-radius:12px;background:#fff;color:#123;font-family:sans-serif">
+<h2 style="color:#0B3D2E">مقدّر ميزانية بناء فيلا</h2>
+<p>تقدير أولي توجيهي فقط للهيكل (gros œuvre) في البناء الجديد — ماشي ثمن تسليم مفتاح، وما كيشملش الإصلاح والكوزينة والصباغة. الإصلاح ما كيتسعّرش من المساحة — خاص المعاينة أولاً.</p>
+<label>المساحة المبنية (م²، بين 40 و2,000)<input id="ag-est-a" type="number" min="40" max="2000" value="200" style="width:100%;padding:.7rem;margin:.4rem 0"></label>
+<label>المستوى<select id="ag-est-t" style="width:100%;padding:.7rem;margin:.4rem 0"><option value="1700" data-name="ÉCO">ÉCO — 1,700 درهم/م²</option><option value="2000" data-name="MOYEN" selected>MOYEN — 2,000 درهم/م²</option><option value="2500" data-name="HAUT">HAUT — 2,500 درهم/م²</option></select></label>
+<div id="ag-est-out" style="background:#f4f7f5;padding:1rem;border-radius:8px;margin:.6rem 0"></div>
+<button id="ag-est-go" style="width:100%;padding:.8rem;background:#25D366;border:0;font-weight:bold;cursor:pointer">صيفط ليا التقدير في واتساب</button>
+<p>التشخيص الأول بالصور في واتساب فابور. devis مكتوب ومفصّل: 600 درهم، كتتخصم كاملة من أول دفعة ملي تبدا الخدمة.</p>
+</section>
+<script>
+(function(){var fmt=function(n){return Math.round(n).toLocaleString('fr-FR')};
+function calc(){var a=+document.getElementById('ag-est-a').value||0,sel=document.getElementById('ag-est-t'),t=+sel.value,name=sel.options[sel.selectedIndex].dataset.name,out=document.getElementById('ag-est-out'),go=document.getElementById('ag-est-go');
+if(a<40||a>2000){out.textContent='دخّل مساحة بين 40 و2,000 م².';go.disabled=true;return null;}
+go.disabled=false;var base=a*t,lo=base*0.85,hi=base*1.15;
+out.innerHTML='تقدير أولي توجيهي فقط — الهيكل (gros œuvre) مستوى '+name+': <strong>بين '+fmt(lo)+' و'+fmt(hi)+' درهم</strong> ('+a+' م² × '+fmt(t)+' درهم/م² ±15%). ماشي ثمن تسليم مفتاح.';
+return {a:a,t:t,name:name,lo:lo,hi:hi};}
+document.getElementById('ag-est-a').addEventListener('input',calc);
+document.getElementById('ag-est-t').addEventListener('change',calc);
+document.getElementById('ag-est-go').addEventListener('click',function(){var r=calc();if(!r)return;
+var msg='السلام عليكم، بغيت devis لبناء فيلا مع Almmich Group.\nنوع المشروع: بناء فيلا (هيكل gros œuvre)\nالمساحة: '+r.a+' م²\nالمستوى: '+r.name+' ('+fmt(r.t)+' درهم/م²)\nالتقدير الأولي التوجيهي: بين '+fmt(r.lo)+' و'+fmt(r.hi)+' درهم\nالمدينة: \nالصور/البلان: \nمصدر: مقدّر الموقع';
+window.open('https://wa.me/212661841633?text='+encodeURIComponent(msg),'_blank');});
+calc();})();
+</script>
+</body></html>
