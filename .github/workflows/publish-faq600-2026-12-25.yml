@@ -1,0 +1,44 @@
+name: publish-faq600-2026-12-25
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/publish-faq600-2026-12-25.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip to root, verify, commit
+        run: |
+          set -e
+          unzip -l publish-faq600-2026-12-25.zip
+          rm -rf /tmp/pkg && mkdir -p /tmp/pkg
+          unzip -o publish-faq600-2026-12-25.zip -d /tmp/pkg
+          find /tmp/pkg -type f | sort
+          SRC=/tmp/pkg
+          if [ ! -f "$SRC/index.html" ] && [ -f "$SRC/files/index.html" ]; then SRC="$SRC/files"; fi
+          if [ ! -f "$SRC/index.html" ]; then
+            FOUND=$(find /tmp/pkg -name index.html | head -n 1)
+            test -n "$FOUND"
+            SRC=$(dirname "$FOUND")
+          fi
+          echo "SRC=$SRC"
+          grep -q 'بشحال devis' "$SRC/index.html"
+          grep -q '600' "$SRC/index.html"
+          grep -q '212661841633' "$SRC/index.html"
+          grep -qiE 'fbq|fbevents|facebook.*pixel|pixel' "$SRC/index.html"
+          if grep -q 'تشطيب' "$SRC/index.html"; then echo 'INTERDIT: تشطيب'; exit 1; fi
+          if grep -qi 'finitions' "$SRC/index.html"; then echo 'INTERDIT: finitions'; exit 1; fi
+          cp -rv "$SRC"/. .
+          rm -rf __MACOSX .DS_Store
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!publish-faq600-2026-12-25.zip' ':!.github/workflows/publish-faq600-2026-12-25.yml'
+          git status --short
+          git diff --cached --stat
+          if git diff --cached --quiet; then echo "Aucun changement"; exit 0; fi
+          git commit -m "Publish FAQ 600 (index.html) 2026-12-25"
+          git push
