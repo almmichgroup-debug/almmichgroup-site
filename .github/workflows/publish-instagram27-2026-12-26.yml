@@ -1,0 +1,21 @@
+name: publish-instagram27-2026-12-26
+on:
+  push:
+    paths:
+      - 'publish-instagram27-2026-12-26.zip'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip package over repo root
+        run: unzip -o publish-instagram27-2026-12-26.zip
+      - name: Commit published files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- '*.html' 'llms.txt'
+          git commit -m "publish: instagram link almmichgroup27 sitewide (2026-12-26)" || echo "nothing to commit"
+          git push
