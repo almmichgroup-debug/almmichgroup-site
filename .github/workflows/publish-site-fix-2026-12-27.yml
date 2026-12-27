@@ -1,0 +1,46 @@
+name: publish-site-fix-2026-12-27
+on:
+  push:
+    branches: [main]
+    paths: ['site-fix-2026-12-27.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-site-fix-2026-12-27
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and verify package
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f site-fix-2026-12-27.zip
+          rm -rf /tmp/site-fix
+          mkdir -p /tmp/site-fix
+          unzip -q site-fix-2026-12-27.zip -d /tmp/site-fix
+          find /tmp/site-fix -type f | sort
+          test "$(find /tmp/site-fix -type f | wc -l | tr -d ' ')" -eq 3
+          test -s /tmp/site-fix/index.html
+          test -s /tmp/site-fix/assets/i18n-fr.js
+          test -s /tmp/site-fix/assets/i18n-en.js
+          cp /tmp/site-fix/index.html index.html
+          mkdir -p assets
+          cp /tmp/site-fix/assets/i18n-fr.js assets/i18n-fr.js
+          cp /tmp/site-fix/assets/i18n-en.js assets/i18n-en.js
+          git status --short
+          git diff --stat
+      - name: Commit published files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/i18n-fr.js assets/i18n-en.js
+          if git diff --cached --quiet; then echo "No changes to publish"; exit 1; fi
+          git diff --cached --name-only
+          git commit -m "إصلاح زر المنيو + 124 ترجمة (index.html + i18n fr/en)"
+          git push
