@@ -1334,6 +1334,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1055143415081924');fbq('track','PageView');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(a&&window.fbq)fbq('track','Contact');});</script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1055143415081924&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
+<link rel="alternate" type="text/markdown" href="https://almmichgroup.com/estimateur.md">
 </head><body>
 <!-- ===== BEGIN page-transition — ستار التنقل السلس بين الصفحات · يُنسخ كما هو (CSS + HTML + JS) مباشرة بعد وسم <body> في أي صفحة ===== -->
 <style id="pt-css">
@@ -1582,7 +1583,7 @@ html.pt-lock{overflow:hidden}
 <div class="est-row"><span data-i18n="est_f3">ضرائب وتراخيص: 2–4%</span><span></span></div>
 <div class="est-row"><span data-i18n="est_f4">احتياط للطوارئ: 10–15%</span><span></span></div>
 </div>
-<div id="estGate" style="margin-top:1.4rem;border:1.5px dashed #C9A227;border-radius:14px;padding:1.1rem;background:#fffdf6">
+<a id="estWaTop" class="est-wa" target="_blank" rel="noopener" onclick="if(typeof gtag==='function')gtag('event','estimator_submit',{transport_type:'beacon',page_path:location.pathname,source:'estimator_whatsapp'});" href="https://wa.me/212661841633" style="display:block;background:#25D366;color:#06281c;text-align:center;font-weight:800;padding:1rem;border-radius:12px;text-decoration:none;margin:1rem 0">💬 صيفط هاد التقدير في واتساب وطلب devis</a><div id="estGate" style="margin-top:1.4rem;border:1.5px dashed #C9A227;border-radius:14px;padding:1.1rem;background:#fffdf6">
 <div style="font-weight:800;color:#0B3D2E;font-size:1.12rem" data-i18n="est_gate_t">بغيتي التفصيل بند ببند؟</div>
 <p style="color:#6b6b60;line-height:1.75;margin:.5rem 0 0" data-i18n="est_gate_d">عطينا الاسم ورقم الهاتف باش يظهر ليك توزيع التقدير على كل مرحلة ديال الأشغال، وملخص نقي واجد للطباعة ولا للحفظ PDF.</p>
 <form id="estLeadForm" novalidate>
@@ -1724,14 +1725,14 @@ function estCalc(){
     city: document.getElementById('estCity').selectedOptions[0].textContent,
     lvlTxt: document.querySelector('input[name="estLvl"]:checked').closest('label').textContent.trim(),
     modeTxt: document.querySelector('input[name="estMode"]:checked').closest('label').textContent.trim() };
-  document.getElementById('estWa').href = estMsg();
+  document.getElementById('estWa').href = estMsg(); var _t=document.getElementById('estWaTop'); if(_t)_t.href=estMsg();
   res.style.display = 'block'; if(typeof gtag==='function')gtag('event','estimator_use',{transport_type:'beacon',page_path:location.pathname,estimator_mode:mode,estimator_level:lvl});
   if(EST_UNLOCKED) estRenderDetail();
   res.scrollIntoView({behavior:'smooth', block:'center'});
 }
 ['estSurf','estFloors'].forEach(function(id){ document.getElementById(id).addEventListener('input', estCovUpdate); document.getElementById(id).addEventListener('change', estCovUpdate); });
 document.querySelectorAll('input[name="estBase"]').forEach(function(r){ r.addEventListener('change', estCovUpdate); });
-['estName','estPhone'].forEach(function(id){ document.getElementById(id).addEventListener('input', function(){ if(EST_LAST) document.getElementById('estWa').href = estMsg(); if(EST_UNLOCKED) estRenderDetail(); }); });
+['estName','estPhone'].forEach(function(id){ document.getElementById(id).addEventListener('input', function(){ if(EST_LAST) document.getElementById('estWa').href = estMsg(); var _t=document.getElementById('estWaTop'); if(_t)_t.href=estMsg(); if(EST_UNLOCKED) estRenderDetail(); }); });
 
 var EST_UNLOCKED = false, EST_SUBMITTED = false;
 var EST_SPLIT = [['est_p_et', 6], ['est_p_pl', 14], ['est_p_rv', 18], ['est_p_mn', 12], ['est_p_pt', 10]];
@@ -1776,7 +1777,7 @@ function estUnlock(){
   var det = document.getElementById('estDetail');
   det.style.display = 'block';
   estRenderDetail();
-  document.getElementById('estWa').href = estMsg();
+  document.getElementById('estWa').href = estMsg(); var _t=document.getElementById('estWaTop'); if(_t)_t.href=estMsg();
   if(!EST_SUBMITTED){ EST_SUBMITTED = true; if(typeof gtag === 'function') gtag('event', 'devis_submit', { transport_type: 'beacon', page_path: location.pathname, source: 'estimator' }); gtag('event','estimator_submit',{transport_type:'beacon',page_path:location.pathname,source:'estimator'}); }
   det.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
@@ -1849,7 +1850,7 @@ document.getElementById('ag-est-a').addEventListener('input',calc);
 document.getElementById('ag-est-t').addEventListener('change',calc);
 document.getElementById('ag-est-go').addEventListener('click',function(){var r=calc();if(!r)return;
 var msg='السلام عليكم، بغيت devis لبناء فيلا مع Almmich Group.\nنوع المشروع: بناء فيلا (هيكل gros œuvre)\nالمساحة: '+r.a+' م²\nالمستوى: '+r.name+' ('+fmt(r.t)+' درهم/م²)\nالتقدير الأولي التوجيهي: بين '+fmt(r.lo)+' و'+fmt(r.hi)+' درهم\nالمدينة: \nالصور/البلان: \nمصدر: مقدّر الموقع';
-window.open('https://wa.me/212661841633?text='+encodeURIComponent(msg),'_blank');});
+if(typeof gtag==='function'){gtag('event','estimator_submit',{transport_type:'beacon',page_path:location.pathname,source:'estimator_simple'});gtag('event','whatsapp_click',{transport_type:'beacon',page_path:location.pathname,link_location:'estimator_simple'});}window.open('https://wa.me/212661841633?text='+encodeURIComponent(msg),'_blank');});
 calc();})();
 </script>
 </body></html>
