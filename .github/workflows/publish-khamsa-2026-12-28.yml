@@ -1,0 +1,18 @@
+name: publish-khamsa-2026-12-28
+on:
+  push:
+    paths: ['khamsa-2026-12-28.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o khamsa-2026-12-28.zip
+          git config user.name "almmichgroup-debug"
+          git config user.email "almmichgroup@gmail.com"
+          git add -A
+          git commit -m "Khamsa 28/12: prix directs, hadada, ferme, EN, hreflang, FAQ schema dedup" || echo "nothing"
+          git push
