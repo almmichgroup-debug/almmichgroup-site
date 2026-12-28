@@ -1,0 +1,8 @@
+/* Almmich Group - portfolio professionnel, chaque photo sa carte (28/12/2026) */
+#portfolio .reveal{opacity:1!important;transform:none!important}
+#portfolio .pfo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;max-width:1120px;margin:0 auto 2.8rem;padding:0 1rem}
+#portfolio .pfo-grid figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--panel-2);box-shadow:0 10px 28px rgba(0,0,0,.28)}
+#portfolio .pfo-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center;display:block}
+#portfolio .pfo-grid figcaption{padding:.8rem 1rem;font-size:.92rem;font-weight:700;color:var(--cream);line-height:1.6;text-align:start;display:flex;gap:.55rem;align-items:center}
+@media (max-width:900px){#portfolio .pfo-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){#portfolio .pfo-grid{grid-template-columns:1fr;gap:1.1rem;padding:0 .9rem}#portfolio .pfo-grid img{aspect-ratio:4/3}}
