@@ -106,3 +106,7 @@ almmichgroup.com
 🌐 موقعنا: https://almmichgroup.com
 
 💬 واتساب
+
+آخر تحديث: 28/12/2026 — Almmich Group، أكدال، الرباط.
+
+تقييمنا على Google ‏5.0 ★★★★★ (6 تقييمات) — شوف التقييمات

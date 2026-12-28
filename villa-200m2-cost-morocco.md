@@ -72,3 +72,7 @@ For your exact project: free first photo diagnosis on WhatsApp, then a technical
 🌐 https://almmichgroup.com — Agdal, Rabat
 
 💬 واتساب
+
+What is included, and what is not? The figures cover the structure (gros œuvre) only: foundations, columns, slabs and load-bearing walls — excluding land, side costs and interior renovation. Interior work is added to your choices: painting from 30 MAD/m², waterproofing from 200, plaster from 150, kitchens 4,500 MAD per linear metre, wall cladding 1,800 MAD/m², doors 2,800 MAD/m². This is an indicative first estimate only. The real price depends on city, soil and specifications (±15%). Send photos and measurements on WhatsApp for a free first diagnosis, then a technical visit and detailed written devis for 600 MAD, deducted in full from the first payment. One-year written warranty, free inspections at 6 and 12 months, photo and video follow-up if you are abroad. See the Arabic version and building costs in Morocco .
+
+Our Google rating: 5.0 ★★★★★ (6 reviews) — see the reviews

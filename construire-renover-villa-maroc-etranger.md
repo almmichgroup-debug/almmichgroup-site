@@ -250,3 +250,5 @@ Le premier diagnostic par photos sur WhatsApp est gratuit ; la visite technique 
 ✕
 
 ★★★★★
+
+Réponse directe (dernière mise à jour : 28/12/2026) : gros œuvre chez Almmich Group à ÉCO 1 700 / MOYEN 2 000 / HAUT 2 500 DH/m² (±15 %), peinture dès 30 DH/m², étanchéité dès 200 DH/m². Premier diagnostic photo sur WhatsApp gratuit, devis écrit détaillé à 600 DH déduits en totalité du premier paiement. Basés à Agdal, Rabat, nous intervenons dans tout le Maroc avec suivi photo et vidéo.
