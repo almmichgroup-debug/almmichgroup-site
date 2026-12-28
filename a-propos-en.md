@@ -1,16 +1,13 @@
 # About Us — Villa Construction in Morocco | Almmich Group
 
-
-
 > Almmich Group — a Moroccan construction, renovation and refurbishment company founded in 2021, based in Agdal, Rabat: a single accountable point of contact.
 
-
-
 Source: https://almmichgroup.com/a-propos-en.html
-
-
+Updated: 2026-12-28
 
 About Us — Villa Construction in Morocco | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,26 @@ Request a quote
 
 🇲🇦 عربي
 
+FR
+
+EN
+
+Home
+
+Our services
+
+Our work
+
+Prices
+
+Library
+
+Our references
+
+Contact us
+
+Request a quote
+
 About us
 
 One accountable company,
@@ -43,6 +60,8 @@ from first contact to handover
 Almmich Group is a Moroccan construction and renovation company serving villa and house owners and institutions — one accountable point of contact, a written itemised quote, and photo and video follow-up of your site.
 
 Worried about hidden costs? Our quote is written and itemised before we start — and the first diagnosis from photos on WhatsApp is free; the technical visit and the detailed written quote cost 600 MAD, deducted in full from the first payment.
+
+Request a quote
 
 Official company identity
 
@@ -82,6 +101,8 @@ What we start, we finish
 
 Once we start a job we do not stop until it is done. No site left half-finished, no promise without follow-up.
 
+Request a quote
+
 Message us on WhatsApp
 
 Which is the best company to build or renovate a villa in Morocco?
@@ -102,9 +123,15 @@ Estimate your project cost for free
 
 Instant estimate per square metre — and the real quote, written and detailed after the site visit.
 
+ALMMICH GROUP
+
+Construction • Renovation • Fit-out
+
 A construction and renovation company — demolition, houses and villas, fit-out and high-end renovation, with one accountable contact from start to handover.
 
 Follow us
+
+Our services
 
 Demolition
 
@@ -116,13 +143,35 @@ Renovation
 
 Navigation
 
+Home
+
 Your project journey
 
 Virtual tour
 
+Our services
+
 Our process
 
 Trust
+
+Request a quote
+
+About us
+
+Our work
+
+Our services
+
+Contact us
+
+About us
+
+Our work
+
+Our services
+
+Contact us
 
 Contact
 
@@ -133,6 +182,8 @@ almmichgroup@gmail.com
 Imm 46, App 30, Avenue OQBA, Agdal, Rabat 10090
 
 Find us on Google Maps
+
+AL MMICH GROUP SARL AU
 
 — ICE 002790689000027 • RC 151493 Rabat • IF 50192187 • TP 25707963
 
@@ -148,16 +199,22 @@ https://almmichgroup.com
 
 ↑ Back to top
 
-✓ Written, itemised quote before work starts · ✓ Photo & video follow-up · ✓
+✓ Written, itemised quote before work starts  ·  ✓ Photo & video follow-up  ·  ✓
 
 One-year written warranty
 
-· ✓ Staged payments 30/40/30
+·  ✓ Staged payments 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimate
 
+📞
+
 Call
+
+✕
 
 ★★★★★

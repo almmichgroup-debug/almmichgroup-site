@@ -1,16 +1,13 @@
 # Villa and farm construction and renovation in Morocco | Almmich Group
 
-
-
 > Almmich Group — villa and house construction and renovation in Morocco, based in Rabat Agdal: written devis, photo/video follow-up, quote 600 MAD deducted.
 
-
-
 Source: https://almmichgroup.com/index-en.html
-
-
+Updated: 2026-12-28
 
 Villa and farm construction and renovation in Morocco | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,30 @@ Request a quote
 
 🇲🇦 Arabic
 
+FR
+
+EN
+
+KO
+
+中文
+
+Home
+
+Our services
+
+Our work
+
+Prices
+
+Library
+
+Our references
+
+Contact us
+
+Request a quote
+
 Construction • Renovation • Fit-out — Morocco
 
 Villa & home construction and renovation,
@@ -43,6 +64,8 @@ you keep your peace of mind
 Instead of running after tradesmen one by one, Almmich Group is a single company accountable for your project from start to handover: demolition, construction, fitting-out and renovation — with a written, itemized quote after a site visit, and photo and video follow-up even if you live far away.
 
 Worried about hidden costs? Our quote is written and itemised before we start — and the first diagnosis from photos on WhatsApp is free; the technical visit and the detailed written quote cost 600 MAD, deducted in full from the first payment.
+
+Request a quote
 
 Chat on WhatsApp
 
@@ -58,33 +81,63 @@ Discover
 
 Demolition
 
+◆
+
 Construction
+
+◆
 
 Fit-out
 
+◆
+
 Renovation
+
+◆
 
 Zellige
 
+◆
+
 Tadelakt
+
+◆
 
 Carpentry
 
+◆
+
 Plumbing
+
+◆
 
 Electricity
 
+◆
+
 Waterproofing
+
+◆
 
 Aluminium
 
+◆
+
 Metalwork
+
+◆
+
+Our services
 
 Three divisions,
 
 one accountability
 
 From demolition to the very last renovation touch, one team and one person in charge — no need to coordinate dozens of tradesmen yourself.
+
+01
+
+Demolition
 
 Demolition of buildings and structures
 
@@ -94,6 +147,12 @@ Rubble removal and management
 
 Site preparation
 
+Request a quote
+
+02
+
+Construction
+
 Turnkey houses and villas — structural work and all trades
 
 Extensions and added floors
@@ -102,11 +161,19 @@ Facilities and equipment — public and private contracts
 
 Reinforced concrete and masonry structures
 
+Request a quote
+
+03
+
+Fit-out
+
 Interior and exterior fit-out
 
 Complete renovation and rehabilitation
 
 Terraces and outdoor spaces
+
+Request a quote
 
 Renovation,
 
@@ -121,6 +188,8 @@ Tiles, marble, parquet, tadelakt
 Walls & ceilings
 
 Plasterwork, carved Moroccan plaster, zellige, painting
+
+Carpentry
 
 Wood, aluminium, PVC, fitted kitchens, wardrobes
 
@@ -139,6 +208,8 @@ Home automation, cameras, alarm systems
 Heating & cooling
 
 Air conditioning, heating, ventilation (VMC)
+
+Metalwork
 
 Gates, stainless-steel railings, metal stairs, pergolas
 
@@ -184,6 +255,8 @@ The villa is rising — keep scrolling
 
 the villa builds as you scroll
 
+01
+
 / 05
 
 Foundations
@@ -198,6 +271,8 @@ The façade
 
 The walls go up and the roof closes over them: the façade takes its final shape — arches and openings drawn to measure, the house standing in full presence.
 
+Renovation
+
 This is where the difference shows: zellige and tadelakt, carved Moroccan plaster, cedar-wood carpentry, plumbing, electrics and waterproofing — every trade by its own team, under the same accountability.
 
 Key
@@ -206,13 +281,35 @@ handover
 
 Dusk falls and the windows light up: end-of-site cleaning and a last walk-through with you — we hand over the keys to a finished, clean project, with nothing left half-done.
 
+01
+
+Foundations
+
+02
+
+Structure
+
+03
+
+The façade
+
+04
+
+Renovation
+
+05
+
 Key handover
 
 2021
 
 Year the company was founded
 
+03
+
 Divisions: demolition • construction • fit-out
+
+10
 
 Renovation trades in detail, a team for each trade
 
@@ -232,27 +329,59 @@ AI design concept — see your home before it's built
 
 The spaces
 
+01
+
+The façade
+
+02
+
 The living room
 
+03
+
 The kitchen
+
+04
 
 The main bathroom
 
 AI concept render — not a real project
 
+01
+
 First stop — outside
+
+The façade
 
 White render and warm travertine, wooden moucharabieh screens that shade the sun and filter the light, and a pool mirroring the dusk sky.
 
+AI concept render — not a real project
+
+02
+
 Second stop — living
+
+The living room
 
 Living and dining rooms open onto the pool: a cedar-slat ceiling, a travertine wall with a zellige panel, and warm light that gathers family and guests.
 
+AI concept render — not a real project
+
+03
+
 Third stop — cooking
+
+The kitchen
 
 A generous natural-stone island and bespoke cedar cabinetry — a kitchen designed for everyday life and for hosting, at once.
 
+AI concept render — not a real project
+
+04
+
 Fourth stop — unwinding
+
+The main bathroom
 
 A bathtub carved from natural stone, pale marble, a fine zellige frieze and a wide window onto the sunset — noble materials, quietly used.
 
@@ -267,6 +396,10 @@ How we work
 Five steps,
 
 crystal clear
+
+01
+
+2021
 
 Year founded
 
@@ -296,13 +429,19 @@ Seriousness is proven,
 
 not just claimed
 
+1
+
 Not the only ones — but the best
 
 We don't claim to be the only ones on the market. We say our work, our seriousness and keeping our word are what set us apart.
 
+2
+
 Serious people you can count on
 
 One single contact accountable for your project, from the first call to handover — you always know who to talk to, and who is responsible.
+
+3
 
 What we start, we finish
 
@@ -316,6 +455,8 @@ the best
 
 we don't stop until it's finished
 
+.
+
 The company's official identity
 
 AL MMICH GROUP SARL AU — a construction and renovation company founded in 2021 (registered on 21/04/2021), headquartered in Agdal, Rabat.
@@ -326,9 +467,15 @@ ICE
 
 002790689000027
 
+RC
+
 151493 Rabat
 
+IF
+
 50192187
+
+TP
 
 25707963
 
@@ -358,9 +505,17 @@ Bathroom: waterproofing & tadelakt
 
 From an old bathroom with leaks and cracks to a tadelakt-and-zellige space: waterproofing first, then a clean, lasting renovation.
 
+After
+
+Before
+
 Moroccan salon: zellige & carved plaster
 
 An empty room with plain walls becomes a Moroccan salon in zellige, carved plaster and cedar wood — the soul of the Moroccan home.
+
+After
+
+Before
 
 Kitchen: full renovation & modern fitting
 
@@ -376,25 +531,47 @@ Our head office is in Rabat Agdal, and projects are accepted across all of Moroc
 
 Casablanca
 
+Request a quote
+
 Rabat
+
+Request a quote
 
 Salé
 
+Request a quote
+
 Témara
+
+Request a quote
 
 Kénitra
 
+Request a quote
+
 Mohammedia
+
+Request a quote
 
 Marrakech
 
+Request a quote
+
 Agadir
+
+Request a quote
 
 Tangier
 
+Request a quote
+
 Fes
 
+Request a quote
+
 Meknes
+
+Request a quote
 
 And all Moroccan cities
 
@@ -419,6 +596,10 @@ Before any work begins, you receive a written, itemised quote after the site vis
 One accountable company
 
 One contact and one accountability, from the first call to handover: no coordinating tradesmen from a distance.
+
+Chat on WhatsApp
+
+Request a quote
 
 Photo & video follow-up — wherever you are in the world
 
@@ -457,6 +638,8 @@ Google reviews
 Our rating on
 
 Google
+
+G
 
 5.0
 
@@ -538,19 +721,35 @@ What our clients say about us
 
 5.0 out of 5 on Google — real reviews published on our Google profile.
 
+★
+
 Badr
+
+★★★★★
 
 Professionalism — Interior painting, exterior painting, project management, floor covering repair
 
 Google review — 5 years ago
 
+★
+
 Badr Labali
+
+★★★★★
 
 Professionalism — Interior painting
 
+Google review — 5 years ago
+
+★
+
 Adam Benaamouche
 
+★★★★★
+
 Quality, professionalism
+
+Google review — 5 years ago
 
 Worked with us? Share your experience
 
@@ -560,23 +759,33 @@ Guarantees
 
 Written guarantees, follow-up even after handover
 
+🛡️
+
 One-year warranty
 
 Written one-year warranty from handover, with a free inspection at 6 months and a second free inspection at 12 months.
+
+📋
 
 Fixed price, written quote
 
 Prices written and itemised before work starts; any extra work requires a supplementary quote signed by you.
 
+📸
+
 Photo and video follow-up
 
 Stage-by-stage reports during the works, and follow-up after handover — wherever you are, in Morocco or abroad.
+
+🤝
 
 One accountable contact
 
 One person responsible for your project, from the first visit to handover and beyond. If we start, we finish.
 
 Continue here
+
+🧮
 
 How much will it cost you?
 
@@ -602,6 +811,8 @@ Discover the founder's experience
 
 📄 Download the presentation file (PDF)
 
+Request a quote
+
 Tell us about
 
 your project
@@ -615,6 +826,8 @@ WhatsApp / Phone
 +212 661-841633
 
 Direct call
+
++212 661-841633
 
 Email
 
@@ -630,13 +843,33 @@ Your project
 
 Only 2 fields are required (
 
+*
+
 ): city and phone. When you send, your request is recorded and WhatsApp opens with a ready-written message to complete the sending.
 
 Full name
 
 City
 
+*
+
 — Choose your city —
+
+Casablanca
+
+Rabat
+
+Salé
+
+Témara
+
+Kénitra
+
+Mohammedia
+
+Marrakech
+
+Agadir
 
 Tanger
 
@@ -648,9 +881,17 @@ Other
 
 Phone number
 
+*
+
 Type of service
 
+Demolition
+
+Construction
+
 Fit-out & renovation
+
+Other
 
 Your message (optional)
 
@@ -668,19 +909,63 @@ or message us directly at
 
 0661841633
 
+.
+
 New request
+
+ALMMICH GROUP
+
+Construction • Renovation • Fit-out
 
 A construction and renovation company — demolition, houses and villas, fit-out and high-end renovation, with one accountable contact from start to handover.
 
+Follow us
+
+Our services
+
+Demolition
+
+Construction
+
+Fit-out
+
+Renovation
+
 Navigation
+
+Home
+
+Your project's journey
+
+Virtual tour
+
+Our services
+
+How we work
+
+Trust
+
+Request a quote
 
 About us
 
+Our work
+
 Partnerships & documents
+
+Our services
 
 Cost calculator
 
+Contact us
+
 Sitemap
+
+Contact
+
++212 661-841633
+
+almmichgroup@gmail.com
 
 Imm 46, App 30, Avenue OQBA, Agdal, Rabat 10090
 
@@ -704,22 +989,64 @@ Nearby pages:
 
 Villa construction in Rabat
 
+·
+
 Villa construction in Casablanca
+
+·
 
 Villa construction in Marrakech
 
 ↑ Back to top
 
-✓ Written, itemised quote before work starts · ✓ Photo & video follow-up · ✓
+✓ Written, itemised quote before work starts  ·  ✓ Photo & video follow-up  ·  ✓
 
 One-year written warranty
 
-· ✓ Staged payments 30/40/30
+·  ✓ Staged payments 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimate
+
+📞
 
 Call
 
+✕
+
+★★★★★
+
 Build a villa in Morocco — cost per m²
+
+Trusted builder in Morocco — remote follow-up for Gulf and international clients
+
+Direct answer (updated 28/12/2026):
+
+villa structure (gros œuvre) at Almmich Group costs
+
+ÉCO 1,700 / MOYEN 2,000 / HAUT 2,500 MAD/m² (±15%)
+
+. Example: a 200 m² structure is about 340,000 / 400,000 / 500,000 MAD depending on level — structure only, land and side costs excluded, indicative orientation only.
+
+How it works from abroad: free first photo diagnosis on WhatsApp, technical site visit, then a detailed written devis (
+
+600 MAD, deducted in full from the first payment
+
+) before anything starts. One accountable company in Agdal, Rabat, photo and video follow-up at every stage, written one-year warranty with free inspections at 6 and 12 months. Google rating:
+
+5.0 ★ (6 real reviews)
+
+—
+
+read them
+
+.
+
+For land purchase, permits, taxes or money transfers, always confirm the current rules with your notary and bank; we build and renovate, we do not give legal advice. WhatsApp
+
++212 661-841633
+
+.

@@ -1,14 +1,9 @@
 # Nos références — مسجلين عند | Almmich Group
 
-
-
 > Almmich Group مسجلة في قوائم المقاولين والموردين لدى سفارات ومعاهد ومنظمات دولية في المغرب. أكدال، الرباط.
 
-
-
 Source: https://almmichgroup.com/referencements.html
-
-
+Updated: 2026-12-28
 
 Nos références — مسجلين عند | Almmich Group
 
@@ -64,7 +59,11 @@ Maroc
 
 OIM
 
+Maroc
+
 UNFPA
+
+Maroc
 
 U.S. Embassy
 
@@ -76,13 +75,19 @@ Maghreb
 
 MAEC
 
+España
+
 Oxfam
+
+Maroc
 
 Handicap
 
 International
 
 CEFA
+
+Maroc
 
 Action contre
 
@@ -96,7 +101,11 @@ Développement
 
 Peace Corps
 
+Morocco
+
 USAID
+
+Morocco
 
 Banque africaine
 
@@ -117,6 +126,16 @@ devis مكتوب، ضمان عام، متابعة بالصور والفيديو.
 احسب تقدير مشروعك
 
 ALMMICH GROUP — بناء وإصلاح الفيلات والمنازل، أكدال الرباط
+
+الرئيسية
+
+·
+
+الخدمات
+
+·
+
+اتصل بنا
 
 أسئلة شائعة
 

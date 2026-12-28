@@ -1,16 +1,13 @@
 # Build or Renovate Your Villa in Morocco | Almmich Group
 
-
-
 > Build or renovate your villa in Morocco from abroad: photo/video inspection, a written quote and follow-up at every stage to turnkey handover. Almmich Group.
 
-
-
 Source: https://almmichgroup.com/build-renovate-villa-morocco.html
-
-
+Updated: 2026-12-28
 
 Build or Renovate Your Villa in Morocco | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,26 @@ Our references
 
 🇲🇦 عربي
 
+FR
+
+EN
+
+الرئيسية
+
+خدماتنا
+
+أعمالنا
+
+الأثمنة
+
+المكتبة
+
+Our references
+
+اتصل بينا
+
+اطلب devis
+
 For villa owners and investors living abroad
 
 Your villa in Morocco…
@@ -44,6 +61,12 @@ You live in the UK, the USA, Europe, the Gulf or anywhere else in the world — 
 
 خايف تستثمر وانت بعيد؟ كنتبعو الورش بالصور والفيديو وكنوصلوك تقارير مرحلة بمرحلة — مخاطب واحد مسؤول.
 
+اطلب devis
+
+الرئيسية
+
+←
+
 International investors
 
 Why Morocco — and why buy from abroad
@@ -52,17 +75,25 @@ More and more buyers living abroad choose Morocco for a second home or an invest
 
 1. A holiday home of your own
 
+—
+
 A villa that is ready when you land — for your holidays, your family stays, and one day perhaps your retirement — in a country with an exceptional climate and lifestyle.
 
 2. A family base in Morocco
+
+—
 
 Many buyers keep close ties with Morocco — family, roots, a city they love. A villa gives those ties a permanent address, looked after properly between your visits.
 
 3. An investment property
 
+—
+
 Marrakech, Agadir, Tangier, Casablanca and Rabat attract visitors and residents all year round, and well-located villas are sought after for seasonal stays. We make no promises about returns — what we guarantee is a property built or renovated properly, so it holds its value.
 
 4. Established international interest
+
+—
 
 Morocco is a long-established destination for foreign residents and investors, with direct flights from most European and Gulf cities and a growing number from North America. Buying from abroad is common — the key is having the right partner on the ground.
 
@@ -84,17 +115,25 @@ Distance is no obstacle when the method is clear and documented. These are our s
 
 1. Discovery call on WhatsApp
 
+—
+
 We start with a call or a WhatsApp conversation to understand your project: type of property, city, and what you want to achieve — new construction, full renovation, or targeted works.
 
 2. Photo/video inspection BEFORE you commit
+
+—
 
 Our team visits the property in Morocco, inspects its full condition — structure, roofs, plumbing, electrical systems and damp — and sends you a report documented with photos and videos stating exactly what the project needs, before any commitment from you.
 
 3. Written, detailed quote
 
+—
+
 Based on the inspection, you receive a written quote detailed line by line: works, materials and stages. No work begins before you approve the quote.
 
 4. Execution with photo/video follow-up, documented handover
+
+—
 
 During the works, you receive photos, videos and progress reports at every stage; at the end, the handover is documented — your project is in your hands, from your own country.
 
@@ -176,6 +215,10 @@ Estimate your project for free
 
 Instant per-m² estimate — the real written quote is prepared after the site visit.
 
+ALMMICH GROUP
+
+Construction • Renovation • Fit-out
+
 A construction and renovation company — demolition, houses and villas, fit-out and high-end renovation, with one accountable contact from start to handover.
 
 Follow us
@@ -210,6 +253,16 @@ About us
 
 Our work
 
+Our services
+
+Contact us
+
+About us
+
+Our work
+
+Our services
+
 Contact us
 
 Contact
@@ -236,16 +289,52 @@ The first diagnosis from photos on WhatsApp is free; the technical visit and the
 
 ↑ رجوع للأعلى
 
-✓ Written, itemised quote before work starts · ✓ Photo & video follow-up · ✓
+✓ Written, itemised quote before work starts  ·  ✓ Photo & video follow-up  ·  ✓
 
 One-year written warranty
 
-· ✓ Staged payments 30/40/30
+·  ✓ Staged payments 30/40/30
 
 WhatsApp
 
+🧮
+
 احسب الثمن
+
+📞
 
 اتصال
 
+✕
+
 ★★★★★
+
+Trusted builder in Morocco — remote follow-up for Gulf and international clients
+
+Direct answer (updated 28/12/2026):
+
+villa structure (gros œuvre) at Almmich Group costs
+
+ÉCO 1,700 / MOYEN 2,000 / HAUT 2,500 MAD/m² (±15%)
+
+. Example: a 200 m² structure is about 340,000 / 400,000 / 500,000 MAD depending on level — structure only, land and side costs excluded, indicative orientation only.
+
+How it works from abroad: free first photo diagnosis on WhatsApp, technical site visit, then a detailed written devis (
+
+600 MAD, deducted in full from the first payment
+
+) before anything starts. One accountable company in Agdal, Rabat, photo and video follow-up at every stage, written one-year warranty with free inspections at 6 and 12 months. Google rating:
+
+5.0 ★ (6 real reviews)
+
+—
+
+read them
+
+.
+
+For land purchase, permits, taxes or money transfers, always confirm the current rules with your notary and bank; we build and renovate, we do not give legal advice. WhatsApp
+
++212 661-841633
+
+.

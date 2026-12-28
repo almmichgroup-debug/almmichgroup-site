@@ -1,16 +1,13 @@
 # Construction et rénovation de villas au Maroc | Almmich Group
 
-
-
 > Almmich Group — construction et rénovation de villas et maisons au Maroc, basés à Rabat Agdal : devis écrit, suivi photo/vidéo, devis 600 DH déduits.
 
-
-
 Source: https://almmichgroup.com/index-fr.html
-
-
+Updated: 2026-12-28
 
 Construction et rénovation de villas au Maroc | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,30 @@ Demander un devis
 
 🇲🇦 Arabe
 
+FR
+
+EN
+
+KO
+
+中文
+
+Accueil
+
+Services
+
+Nos réalisations
+
+Tarifs
+
+Bibliothèque
+
+Nos références
+
+Contact
+
+Demander un devis
+
 Construction • Rénovation • Aménagement — Maroc
 
 Construction et rénovation de villas et maisons,
@@ -43,6 +64,8 @@ vous gardez l'esprit tranquille
 Au lieu de courir après les artisans un par un, Almmich Group est l'entreprise unique responsable de votre projet, du début à la livraison : démolition, construction, aménagement et rénovation — avec un devis écrit et détaillé après visite de votre site, et un suivi par photos et vidéos, même si vous vivez loin.
 
 Peur des coûts cachés ? Notre devis est écrit et détaillé avant de commencer — et le premier diagnostic sur photos via WhatsApp est gratuit ; la visite technique et le devis écrit détaillé coûtent 600 DH, déduits intégralement du premier paiement.
+
+Demander un devis
 
 Discuter sur WhatsApp
 
@@ -58,27 +81,51 @@ Découvrir
 
 Démolition
 
+◆
+
 Construction
+
+◆
 
 Aménagement
 
+◆
+
 Rénovation
+
+◆
 
 Zellige
 
+◆
+
 Tadelakt
+
+◆
 
 Menuiserie
 
+◆
+
 Plomberie
+
+◆
 
 Électricité
 
+◆
+
 Étanchéité
+
+◆
 
 Aluminium
 
+◆
+
 Métallerie
+
+◆
 
 Nos services
 
@@ -88,6 +135,10 @@ une seule responsabilité
 
 De la démolition à la dernière touche de rénovation, une seule équipe et un seul responsable — sans avoir à coordonner des dizaines d'artisans.
 
+01
+
+Démolition
+
 Démolition de bâtiments et ouvrages
 
 Démolition sélective et déconstruction
@@ -95,6 +146,12 @@ Démolition sélective et déconstruction
 Évacuation et gestion des gravats
 
 Préparation du terrain
+
+Demander un devis
+
+02
+
+Construction
 
 Maisons et villas clé en main — gros œuvre et tous corps d'état
 
@@ -104,11 +161,19 @@ Ouvrages et équipements — marchés publics et privés
 
 Structures en béton armé et maçonnerie
 
+Demander un devis
+
+03
+
+Aménagement
+
 Aménagement intérieur et extérieur
 
 Rénovation et réhabilitation complète
 
 Terrasses et aménagements extérieurs
+
+Demander un devis
 
 Le détail de la
 
@@ -123,6 +188,8 @@ Carrelage, marbre, parquet, tadelakt
 Murs & plafonds
 
 Plâtrerie, plâtre sculpté marocain, zellige, peinture
+
+Menuiserie
 
 Bois, aluminium, PVC, cuisines équipées, dressings
 
@@ -188,6 +255,8 @@ La villa se construit — continuez
 
 la villa se construit au fil du défilement
 
+01
+
 / 05
 
 Les
@@ -196,13 +265,21 @@ fondations
 
 Tout commence sous terre : terrassement précis, semelles et fondations en béton armé fidèles aux plans — ce qui est juste dès la base dure des décennies.
 
+La
+
 structure
 
 Les poteaux et les dalles montent étage par étage : béton armé et maçonnerie au cordeau — c'est la structure qui décide de la durée de vie de tout le projet, et nous la suivons en photos et vidéos.
 
+La
+
 façade
 
 Les murs se montent et la toiture se referme : la façade prend sa forme définitive — arcs et ouvertures dessinés sur mesure, la maison se dresse dans toute sa prestance.
+
+La
+
+rénovation
 
 C'est ici que la différence se voit : zellige et tadelakt, plâtre marocain sculpté, menuiserie en bois de cèdre, plomberie, électricité et étanchéité — chaque métier par son équipe, sous la même responsabilité.
 
@@ -212,11 +289,23 @@ des clés
 
 Le jour tombe et les fenêtres s'illuminent : nettoyage de fin de chantier et dernière visite du site avec vous — nous vous remettons les clés d'un projet terminé et propre, sans rien laisser en plan.
 
+01
+
 Fondations
+
+02
 
 Structure
 
+03
+
 Façade
+
+04
+
+Rénovation
+
+05
 
 Remise des clés
 
@@ -224,7 +313,11 @@ Remise des clés
 
 Année de fondation de l'entreprise
 
+03
+
 Pôles : démolition • construction • aménagement
+
+10
 
 Métiers de rénovation détaillés, une équipe par métier
 
@@ -244,29 +337,59 @@ Rendu conceptuel IA — visualisez votre villa avant sa construction
 
 Les espaces
 
+01
+
 La façade
+
+02
 
 Le salon
 
+03
+
 La cuisine
+
+04
 
 La salle de bain principale
 
 Rendu IA — concept, pas un projet réel
 
+01
+
 Première étape — l'extérieur
+
+La façade
 
 Enduit blanc et travertin chaud, moucharabiehs en bois qui filtrent le soleil, et une piscine qui reflète le bleu du crépuscule.
 
+Rendu IA — concept, pas un projet réel
+
+02
+
 Deuxième étape — la vie
+
+Le salon
 
 Séjour et salle à manger ouverts sur la piscine : plafond à lattes de cèdre, mur en travertin et panneau de zellige, sous une lumière chaude qui rassemble famille et invités.
 
+Rendu IA — concept, pas un projet réel
+
+03
+
 Troisième étape — la cuisine
+
+La cuisine
 
 Un grand îlot en pierre naturelle et une menuiserie en cèdre sur mesure — une cuisine pensée pour le quotidien comme pour recevoir.
 
+Rendu IA — concept, pas un projet réel
+
+04
+
 Quatrième étape — la détente
+
+La salle de bain principale
 
 Une baignoire sculptée dans la pierre naturelle, un marbre clair, une fine frise de zellige et une large fenêtre sur le couchant — des matériaux nobles, en toute sobriété.
 
@@ -282,7 +405,13 @@ Cinq étapes,
 
 en toute clarté
 
+01
+
+2021
+
 Année de fondation
+
+Contact
 
 Un message WhatsApp ou ce formulaire suffit : décrivez votre projet, nous vous répondons et nous fixons ensemble la suite.
 
@@ -308,13 +437,19 @@ Le sérieux se prouve,
 
 il ne se proclame pas
 
+1
+
 Pas les seuls — mais les meilleurs
 
 Nous ne prétendons pas être les seuls sur le marché. Nous disons que notre travail, notre sérieux et notre parole sont ce qui nous distingue.
 
+2
+
 Des gens sérieux, sur qui compter
 
 Un seul interlocuteur responsable de votre projet, du premier appel à la livraison — vous savez à qui parler, et qui est responsable.
+
+3
 
 Ce que nous commençons, nous le finissons
 
@@ -328,6 +463,8 @@ les meilleurs
 
 nous ne nous arrêtons pas avant de l'avoir terminé
 
+.
+
 L'identité officielle de l'entreprise
 
 AL MMICH GROUP SARL AU — entreprise de construction et de rénovation fondée en 2021 (immatriculation le 21/04/2021), siège à Agdal, Rabat.
@@ -338,9 +475,15 @@ ICE
 
 002790689000027
 
+RC
+
 151493 Rabat
 
+IF
+
 50192187
+
+TP
 
 25707963
 
@@ -370,9 +513,17 @@ Salle de bain : étanchéité & tadelakt
 
 D'une salle de bain vieillie, fissurée et sujette aux infiltrations, à un espace en tadelakt et zellige : l'étanchéité d'abord, puis une rénovation propre et durable.
 
+Après
+
+Avant
+
 Salon marocain : zellige & plâtre sculpté
 
 Une pièce vide aux murs ordinaires devient un salon marocain en zellige, plâtre sculpté et bois de cèdre — l'âme de la maison marocaine.
+
+Après
+
+Avant
 
 Cuisine : rénovation complète & équipement moderne
 
@@ -388,25 +539,47 @@ Notre siège : Rabat Agdal, toutes les villes à égalité — et des projets ac
 
 Casablanca
 
+Demander un devis
+
 Rabat
+
+Demander un devis
 
 Salé
 
+Demander un devis
+
 Témara
+
+Demander un devis
 
 Kénitra
 
+Demander un devis
+
 Mohammedia
+
+Demander un devis
 
 Marrakech
 
+Demander un devis
+
 Agadir
+
+Demander un devis
 
 Tanger
 
+Demander un devis
+
 Fès
 
+Demander un devis
+
 Meknès
+
+Demander un devis
 
 Et toutes les villes du Maroc
 
@@ -431,6 +604,10 @@ Avant le moindre travaux, vous recevez un devis écrit et détaillé, poste par 
 Une seule entreprise responsable
 
 Un seul interlocuteur et une seule responsabilité, du premier contact à la livraison : fini la coordination d'artisans à distance.
+
+Discuter sur WhatsApp
+
+Demander un devis
 
 Suivi en photos et vidéos — où que vous soyez dans le monde
 
@@ -469,6 +646,8 @@ Avis Google
 Notre note sur
 
 Google
+
+G
 
 5.0
 
@@ -550,19 +729,35 @@ Ce que nos clients disent de nous
 
 5,0 sur 5 sur Google — avis réels publiés sur notre fiche Google.
 
+★
+
 Badr
+
+★★★★★
 
 Professionnalisme — Peinture d'intérieur, peinture extérieure, gestion de projets, réparation de revêtements de sol
 
 Avis Google — il y a 5 ans
 
+★
+
 Badr Labali
+
+★★★★★
 
 Professionnalisme — Peinture d'intérieur
 
+Avis Google — il y a 5 ans
+
+★
+
 Adam Benaamouche
 
+★★★★★
+
 Qualité, professionnalisme
+
+Avis Google — il y a 5 ans
 
 Vous avez travaillé avec nous ? Partagez votre expérience
 
@@ -572,21 +767,33 @@ Garanties
 
 Des garanties écrites, un suivi même après la livraison
 
+🛡️
+
 Garantie d'un an
 
 Garantie écrite d'un an à compter de la livraison, avec inspection gratuite à 6 mois et seconde inspection gratuite à 12 mois.
+
+📋
 
 Prix ferme, devis écrit
 
 Prix écrits et détaillés poste par poste avant le démarrage ; tout travail supplémentaire exige un devis complémentaire signé par vous.
 
+📸
+
 Suivi photo et vidéo
 
 Des rapports étape par étape pendant les travaux, et un suivi après la livraison — où que vous soyez, au Maroc ou à l'étranger.
 
+🤝
+
+Un seul interlocuteur responsable
+
 Un seul responsable pour votre projet, de la première visite à la livraison et au-delà. Si nous commençons, nous finissons.
 
 Continuez ici
+
+🧮
 
 Combien ça va vous coûter ?
 
@@ -628,6 +835,8 @@ WhatsApp / Téléphone
 
 Appel direct
 
++212 661-841633
+
 Email
 
 almmichgroup@gmail.com
@@ -642,19 +851,55 @@ Votre projet
 
 Seuls 2 champs sont obligatoires (
 
+*
+
 ) : la ville et le téléphone. À l'envoi, votre demande est enregistrée et WhatsApp s'ouvre avec un message déjà rédigé pour terminer l'envoi.
 
 Nom complet
 
 Ville
 
+*
+
 — Choisissez votre ville —
+
+Casablanca
+
+Rabat
+
+Salé
+
+Témara
+
+Kénitra
+
+Mohammedia
+
+Marrakech
+
+Agadir
+
+Tanger
+
+Fès
+
+Meknès
 
 Autre
 
 Téléphone
 
+*
+
 Type de service
+
+Démolition
+
+Construction
+
+Aménagement
+
+Autre
 
 Votre message (optionnel)
 
@@ -674,23 +919,63 @@ ou écrivez-nous directement au
 
 0661841633
 
+.
+
 Nouvelle demande
+
+ALMMICH GROUP
+
+Construction • Rénovation • Aménagement
 
 Entreprise de construction et de rénovation — démolition, maisons et villas, aménagement et rénovation haut de gamme, avec un seul interlocuteur responsable du début à la livraison.
 
+Suivez-nous
+
+Nos services
+
+Démolition
+
+Construction
+
+Aménagement
+
+Rénovation
+
 Navigation
+
+Accueil
 
 Le chantier en images
 
+Visite virtuelle
+
+Services
+
 Processus
+
+Confiance
+
+Demander un devis
 
 Qui sommes-nous
 
+Nos réalisations
+
 Partenariats et documents
+
+Nos services
 
 Calculateur de coût
 
+Contact
+
 Plan du site
+
+Contact
+
++212 661-841633
+
+almmichgroup@gmail.com
 
 Imm 46, App 30, Avenue OQBA, Agdal, Rabat 10090
 
@@ -712,14 +997,22 @@ https://almmichgroup.com
 
 ↑ Retour en haut
 
-✓ Devis écrit et détaillé avant le démarrage · ✓ Suivi par photos et vidéo · ✓
+✓ Devis écrit et détaillé avant le démarrage  ·  ✓ Suivi par photos et vidéo  ·  ✓
 
 Garantie écrite d’un an
 
-· ✓ Paiement par étapes 30/40/30
+·  ✓ Paiement par étapes 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimer
 
+📞
+
 Appeler
+
+✕
+
+★★★★★

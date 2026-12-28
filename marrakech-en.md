@@ -1,16 +1,13 @@
-# Villa Construction & Renovation Marrakech | Almmich Group
-
-
+# Villa Construction &amp; Renovation Marrakech | Almmich Group
 
 > Almmich Group in Marrakech: villa construction and renovation — written quote, photo/video follow-up, free photo diagnosis, quote 600 MAD deducted.
 
-
-
 Source: https://almmichgroup.com/marrakech-en.html
-
-
+Updated: 2026-12-28
 
 Villa Construction & Renovation Marrakech | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,26 @@ Request a quote
 
 🇲🇦 Arabic
 
+FR
+
+EN
+
+Home
+
+Our services
+
+Our work
+
+Prices
+
+Library
+
+Our references
+
+Contact us
+
+Request a quote
+
 Where we work
 
 Villa and house construction and renovation in
@@ -43,6 +60,14 @@ Marrakech
 Almmich Group works in Marrakech — the Palmeraie and the villa districts: new builds, renovation and full refurbishment, with one accountable point of contact and a written quote.
 
 Worried about hidden costs? Our quote is written and itemised before we start — and the first diagnosis from photos on WhatsApp is free; the technical visit and the detailed written quote cost 600 MAD, deducted in full from the first payment.
+
+Request a quote
+
+Home
+
+›
+
+Marrakech
 
 If you own a villa or a house in Marrakech and are planning a build or a renovation, we support you from the first visit to handover: site inspection, deprestation of the trades needed, and a clear itemised quote before any commitment.
 
@@ -80,6 +105,8 @@ Casablanca
 
 Bouskoura
 
+Marrakech
+
 Agadir
 
 Tangier
@@ -102,9 +129,15 @@ Estimate your project cost for free
 
 Instant estimate per square metre — and the real quote, written and detailed after the site visit.
 
+ALMMICH GROUP
+
+Construction • Renovation • Fit-out
+
 A construction and renovation company — demolition, houses and villas, fit-out and high-end renovation, with one accountable contact from start to handover.
 
 Follow us
+
+Our services
 
 Demolition
 
@@ -116,6 +149,8 @@ Renovation
 
 Navigation
 
+Home
+
 Your project journey
 
 Virtual tour
@@ -126,7 +161,23 @@ Our process
 
 Trust
 
+Request a quote
+
 About us
+
+Our work
+
+Our services
+
+Contact us
+
+About us
+
+Our work
+
+Our services
+
+Contact us
 
 Contact
 
@@ -154,16 +205,22 @@ https://almmichgroup.com
 
 ↑ Back to top
 
-✓ Written, itemised quote before work starts · ✓ Photo & video follow-up · ✓
+✓ Written, itemised quote before work starts  ·  ✓ Photo & video follow-up  ·  ✓
 
 One-year written warranty
 
-· ✓ Staged payments 30/40/30
+·  ✓ Staged payments 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimate
 
+📞
+
 Call
+
+✕
 
 ★★★★★

@@ -1,16 +1,13 @@
 # Nos services — construction de villas au Maroc | Almmich Group
 
-
-
 > Services Almmich Group à Rabat (Agdal) : construction et rénovation de villas et fermes, gros œuvre, étanchéité dès 200 DH/m², peinture dès 30 DH/m², cuisines 4 500 DH/ml. Devis écrit, suivi photo/vidéo, garantie 1 an. WhatsApp 0661841633.
 
-
-
 Source: https://almmichgroup.com/services-fr.html
-
-
+Updated: 2026-12-28
 
 Nos services — construction de villas au Maroc | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,28 @@ Demander un devis
 
 🇲🇦 Arabe
 
+FR
+
+EN
+
+Accueil
+
+Nos services
+
+Nos réalisations
+
+Tarifs
+
+Bibliothèque
+
+Nos références
+
+Contact
+
+Demander un devis
+
+Nos services
+
 Trois pôles —
 
 chaque métier avec son équipe
@@ -42,33 +61,59 @@ De la démolition à la livraison : nous couvrons tout le projet sous une seule 
 
 Peur des coûts cachés ? Notre devis est écrit et détaillé avant de commencer — et le premier diagnostic sur photos via WhatsApp est gratuit ; la visite technique et le devis écrit détaillé coûtent 600 DH, déduits intégralement du premier paiement.
 
+Demander un devis
+
 Démolition
+
+✓
 
 Démolition de bâtiments et d'ouvrages
 
+✓
+
 Démolition sélective et dépose
 
+✓
+
 Évacuation et gestion des gravats
+
+✓
 
 Préparation du terrain à bâtir
 
 Construction
 
+✓
+
 Maisons et villas clé en main — gros œuvre et tous corps d'état
+
+✓
 
 Extensions et étages supplémentaires
 
+✓
+
 Ouvrages et équipements — marchés publics et privés
+
+✓
 
 Structures en béton armé et maçonnerie
 
 Aménagement
 
+✓
+
 Aménagement intérieur et extérieur
+
+✓
 
 Rénovation de villa et de maison, réhabilitation complète
 
+✓
+
 Terrasses et aménagements extérieurs
+
+✓
 
 Rénovation détaillée : zellige, tadelakt, plâtre sculpté, menuiserie
 
@@ -100,13 +145,27 @@ Estimez le coût de votre projet gratuitement
 
 Estimation instantanée au mètre carré — et le vrai devis, écrit et détaillé après la visite du site.
 
+ALMMICH GROUP
+
+Construction • Rénovation • Aménagement
+
 Entreprise de construction et de rénovation — démolition, maisons et villas, aménagement et rénovation haut de gamme, avec un seul interlocuteur responsable du début à la livraison.
 
 Suivez-nous
 
+Nos services
+
+Démolition
+
+Construction
+
+Aménagement
+
 Rénovation
 
 Navigation
+
+Accueil
 
 Le chantier en images
 
@@ -118,7 +177,23 @@ Processus
 
 Confiance
 
+Demander un devis
+
 Qui sommes-nous
+
+Nos réalisations
+
+Nos services
+
+Contact
+
+Qui sommes-nous
+
+Nos réalisations
+
+Nos services
+
+Contact
 
 +212 661-841633
 
@@ -144,16 +219,22 @@ https://almmichgroup.com
 
 ↑ Haut de page
 
-✓ Devis écrit et détaillé avant le démarrage · ✓ Suivi par photos et vidéo · ✓
+✓ Devis écrit et détaillé avant le démarrage  ·  ✓ Suivi par photos et vidéo  ·  ✓
 
 Garantie écrite d’un an
 
-· ✓ Paiement par étapes 30/40/30
+·  ✓ Paiement par étapes 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimer
 
+📞
+
 Appeler
+
+✕
 
 ★★★★★

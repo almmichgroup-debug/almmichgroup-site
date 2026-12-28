@@ -1,16 +1,13 @@
 # Contact — construction de villas au Maroc | Almmich Group
 
-
-
 > Contactez Almmich Group, basés à Rabat Agdal : WhatsApp +212 661-841633, e-mail almmichgroup@gmail.com — interventions dans tout le Maroc.
 
-
-
 Source: https://almmichgroup.com/contact-fr.html
-
-
+Updated: 2026-12-28
 
 Contact — construction de villas au Maroc | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,28 @@ Demander un devis
 
 🇲🇦 Arabe
 
+FR
+
+EN
+
+Accueil
+
+Nos services
+
+Nos réalisations
+
+Tarifs
+
+Bibliothèque
+
+Nos références
+
+Contact
+
+Demander un devis
+
+Contact
+
 Parlez-nous de
 
 votre projet
@@ -41,6 +60,8 @@ votre projet
 Un message WhatsApp ou le formulaire de devis suffit : nous vous répondons et définissons la prochaine étape avec vous. Demander un devis, sans engagement.
 
 Fatigué des promesses sans suivi ? Nous suivons le chantier en photos et vidéos, étape par étape — devis écrit avant de commencer.
+
+Demander un devis
 
 WhatsApp / Téléphone
 
@@ -112,9 +133,15 @@ Estimez le coût de votre projet gratuitement
 
 Estimation instantanée au mètre carré — et le vrai devis, écrit et détaillé après la visite du site.
 
+ALMMICH GROUP
+
+Construction • Rénovation • Aménagement
+
 Entreprise de construction et de rénovation — démolition, maisons et villas, aménagement et rénovation haut de gamme, avec un seul interlocuteur responsable du début à la livraison.
 
 Suivez-nous
+
+Nos services
 
 Démolition
 
@@ -126,6 +153,8 @@ Rénovation
 
 Navigation
 
+Accueil
+
 Le chantier en images
 
 Visite virtuelle
@@ -136,7 +165,31 @@ Processus
 
 Confiance
 
+Demander un devis
+
 Qui sommes-nous
+
+Nos réalisations
+
+Nos services
+
+Contact
+
+Qui sommes-nous
+
+Nos réalisations
+
+Nos services
+
+Contact
+
++212 661-841633
+
+almmichgroup@gmail.com
+
+Imm 46, App 30, Avenue OQBA, Agdal, Rabat 10090
+
+Voir sur Google Maps
 
 AL MMICH GROUP SARL AU
 
@@ -156,16 +209,34 @@ Le premier diagnostic par photos sur WhatsApp est gratuit ; la visite technique 
 
 ↑ Haut de page
 
-✓ Devis écrit et détaillé avant le démarrage · ✓ Suivi par photos et vidéo · ✓
+✓ Devis écrit et détaillé avant le démarrage  ·  ✓ Suivi par photos et vidéo  ·  ✓
 
 Garantie écrite d’un an
 
-· ✓ Paiement par étapes 30/40/30
+·  ✓ Paiement par étapes 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimer
+
+📞
 
 Appeler
 
+✕
+
 ★★★★★
+
+5.0 ★★★★★
+
+— 6 تقييمات حقيقية على Google
+
+Almmich Group — أكدال، الرباط. ضمان مكتوب سنة واحدة، devis مكتوب قبل البداية، ومتابعة بالصور والفيديو.
+
+شوف التقييمات ولا خلي تقييمك على Google
+
+·
+
+واتساب 0661841633

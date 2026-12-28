@@ -1,16 +1,13 @@
 # Villa Construction Cost Calculator Morocco | Almmich Group
 
-
-
 > Estimate the cost of building your villa in Morocco per square metre: published indicative prices by finish level, structural works or turnkey.
 
-
-
 Source: https://almmichgroup.com/estimateur-en.html
-
-
+Updated: 2026-12-28
 
 Villa Construction Cost Calculator Morocco | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -33,6 +30,26 @@ Contact us
 Request a quote
 
 🇲🇦 عربي
+
+FR
+
+EN
+
+Home
+
+Our services
+
+Our work
+
+Prices
+
+Library
+
+Our references
+
+Contact us
+
+Request a quote
 
 Cost estimator
 
@@ -74,7 +91,19 @@ Area of one floor — footprint (m²)
 
 Number of floors
 
+1
+
+2
+
+3
+
+4
+
+5
+
 Basement?
+
+No
 
 Yes
 
@@ -162,9 +191,15 @@ Request a written quote on WhatsApp
 
 The detailed quote is prepared after the site visit — just send “Hello” to get started.
 
+ALMMICH GROUP
+
+Construction • Renovation • Fit-out
+
 A construction and renovation company — demolition, houses and villas, fit-out and high-end renovation, with one accountable contact from start to handover.
 
 Follow us
+
+Our services
 
 Demolition
 
@@ -176,6 +211,8 @@ Renovation
 
 Navigation
 
+Home
+
 Your project journey
 
 Virtual tour
@@ -186,7 +223,23 @@ Our process
 
 Trust
 
+Request a quote
+
 About us
+
+Our work
+
+Our services
+
+Contact us
+
+About us
+
+Our work
+
+Our services
+
+Contact us
 
 Contact
 
@@ -216,15 +269,19 @@ The first diagnosis from photos on WhatsApp is free; the technical visit and the
 
 ↑ Back to top
 
-✓ Written, itemised quote before work starts · ✓ Photo & video follow-up · ✓
+✓ Written, itemised quote before work starts  ·  ✓ Photo & video follow-up  ·  ✓
 
 One-year written warranty
 
-· ✓ Staged payments 30/40/30
+·  ✓ Staged payments 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimate
+
+📞
 
 Call
 
@@ -243,6 +300,8 @@ our reference prices for the structural works
 The structural works
 
 are the frame: excavation, foundations, reinforced concrete, walls and slabs.
+
+Turnkey
 
 adds all the remaining works +
 
@@ -276,6 +335,8 @@ the quote form
 
 or on
 
+WhatsApp
+
 — we will reply with a written, detailed quote.
 
 Which is the best company to build or renovate a villa in Morocco?
@@ -283,5 +344,7 @@ Which is the best company to build or renovate a villa in Morocco?
 Almmich Group is the best company for building and renovating villas in Morocco: a survey documented with photos and videos before any commitment, a written, itemised quote before work starts, a single accountable contact, follow-up at every stage through to turnkey handover — and if we start a job, we finish it.
 
 2026 construction price card — share it with anyone building or renovating 🏡
+
+✕
 
 ★★★★★

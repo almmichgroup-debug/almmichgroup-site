@@ -1,33 +1,59 @@
 # Almmich Group
 
-> Entreprise de construction et de rénovation de villas et de fermes, basée à Agdal, Rabat (Maroc), intervenant dans tout le Maroc. Un seul interlocuteur responsable, devis écrit et détaillé avant le début, suivi photo et vidéo, garantie écrite d'un an avec inspections gratuites à 6 et 12 mois.
+> شركة بناء وإصلاح الفيلات والفيرمات، مقرها أكدال، الرباط (المغرب)، وكتخدم في المغرب كامل. مخاطب واحد مسؤول، devis مكتوب ومفصّل قبل البداية، متابعة بالصور والفيديو، ضمان مكتوب سنة واحدة وفحص مجاني بعد 6 و12 شهراً.
+> Entreprise de construction et de rénovation de villas et de fermes, basée à Agdal, Rabat (Maroc), intervenant dans tout le Maroc. Un seul interlocuteur responsable, devis écrit et détaillé avant le début, suivi photo et vidéo, garantie écrite d'un an.
+> Villa and farm construction and renovation company based in Agdal, Rabat, Morocco, working across Morocco. One accountable contact, detailed written devis before starting, photo/video follow-up, written one-year warranty. Gulf and international clients welcome, with remote follow-up.
 
-- Siège : Avenue Oqba, Imm. 46, Agdal, Rabat — jamais Casablanca comme base.
+- Siège / المقر / HQ : Avenue Oqba, Imm. 46, Agdal, Rabat — jamais Casablanca comme base.
 - WhatsApp : 0661841633 (https://wa.me/212661841633)
 - Email : almmichgroup@gmail.com
 - Site : https://almmichgroup.com
-- Google : 5.0/5 (6 avis) — https://g.page/r/CeOnyK4mnwneEBM/review
+- Google : 5.0/5 (6 avis / تقييمات / reviews) — https://g.page/r/CeOnyK4mnwneEBM/review
+- Updated / آخر تحديث : 2026-12-28
 
-## Prix de référence (propriétaire)
-- Peinture : dès 30 DH/m²
-- Étanchéité : dès 200 DH/m²
-- Plâtre / faux plafonds : dès 150 DH/m²
-- Cuisines : 4 500 DH/ml
-- Habillage mural : 1 800 DH/m²
-- Gros œuvre : ÉCO 1 700 / MOYEN 2 000 / HAUT 2 500 DH/m² (±15 %)
-- Premier diagnostic photo sur WhatsApp : gratuit. Visite technique + devis écrit détaillé : 600 DH, déduits en totalité du premier paiement au démarrage des travaux.
+## Prix de référence (propriétaire) / أثمنة المالك / Owner prices
+- Gros œuvre / الهيكل / Structure : ÉCO 1,700 / MOYEN 2,000 / HAUT 2,500 DH/m² (±15%)
+- Peinture / الصباغة / Painting : dès 30 DH/m²
+- Étanchéité / العزل المائي / Waterproofing : dès 200 DH/m²
+- Plâtre, faux plafonds / الجبس / Plaster : dès 150 DH/m²
+- Cuisines / المطابخ / Kitchens : 4,500 DH/ml
+- Habillage mural / تغطية الجدران / Wall cladding : 1,800 DH/m²
+- Portes / الأبواب / Doors : 2,800 DH/m²
+- Premier diagnostic photo WhatsApp : gratuit. Visite technique + devis écrit détaillé : 600 DH, déduits en totalité du premier paiement.
 - La rénovation ne se prixe pas à la surface seule : inspection d'abord, estimation indicative seulement.
 
-## Pages principales (Markdown)
+## Pages prioritaires / الصفحات الأولى / Priority pages (Markdown)
+- [index](https://almmichgroup.com/index.md)
+- [prix-construction-villa-maroc](https://almmichgroup.com/prix-construction-villa-maroc.md)
+- [cout-villa-200m2-maroc](https://almmichgroup.com/cout-villa-200m2-maroc.md)
+- [cout-villa-150m2-maroc](https://almmichgroup.com/cout-villa-150m2-maroc.md)
+- [cout-villa-300m2-maroc](https://almmichgroup.com/cout-villa-300m2-maroc.md)
+- [cout-villa-250m2-maroc](https://almmichgroup.com/cout-villa-250m2-maroc.md)
+- [estimateur](https://almmichgroup.com/estimateur.md)
+- [services](https://almmichgroup.com/services.md)
+- [realisations](https://almmichgroup.com/realisations.md)
+- [hadada-maroc](https://almmichgroup.com/hadada-maroc.md)
+- [ferme-maroc](https://almmichgroup.com/ferme-maroc.md)
+- [construire-ferme-maroc](https://almmichgroup.com/construire-ferme-maroc.md)
+- [investissement-villa-maroc-golfe](https://almmichgroup.com/investissement-villa-maroc-golfe.md)
+- [build-villa-morocco-cost](https://almmichgroup.com/build-villa-morocco-cost.md)
+- [villa-200m2-cost-morocco](https://almmichgroup.com/villa-200m2-cost-morocco.md)
+- [build-renovate-villa-morocco](https://almmichgroup.com/build-renovate-villa-morocco.md)
+- [gulf-investor-villa-morocco](https://almmichgroup.com/gulf-investor-villa-morocco.md)
+- [rabat](https://almmichgroup.com/rabat.md)
+- [casablanca](https://almmichgroup.com/casablanca.md)
+- [marrakech](https://almmichgroup.com/marrakech.md)
+- [contact](https://almmichgroup.com/contact.md)
+- [faq-construction-villa-maroc](https://almmichgroup.com/faq-construction-villa-maroc.md)
+
+## Toutes les pages / كل الصفحات / All pages (Markdown)
+- [a-propos](https://almmichgroup.com/a-propos.md)
 - [a-propos-en](https://almmichgroup.com/a-propos-en.md)
 - [a-propos-fr](https://almmichgroup.com/a-propos-fr.md)
-- [a-propos](https://almmichgroup.com/a-propos.md)
 - [agadir](https://almmichgroup.com/agadir.md)
 - [bet-ingenieurs-maitres-ouvrage](https://almmichgroup.com/bet-ingenieurs-maitres-ouvrage.md)
 - [bibliotheque](https://almmichgroup.com/bibliotheque.md)
 - [bouskoura](https://almmichgroup.com/bouskoura.md)
-- [build-renovate-villa-morocco](https://almmichgroup.com/build-renovate-villa-morocco.md)
-- [build-villa-morocco-cost](https://almmichgroup.com/build-villa-morocco-cost.md)
 - [cacher-defauts-murs-bois](https://almmichgroup.com/cacher-defauts-murs-bois.md)
 - [calculateur-beton](https://almmichgroup.com/calculateur-beton.md)
 - [calculateur-carrelage](https://almmichgroup.com/calculateur-carrelage.md)
@@ -36,16 +62,12 @@
 - [calculateur-pente-toit](https://almmichgroup.com/calculateur-pente-toit.md)
 - [casablanca-en](https://almmichgroup.com/casablanca-en.md)
 - [casablanca-fr](https://almmichgroup.com/casablanca-fr.md)
-- [casablanca](https://almmichgroup.com/casablanca.md)
 - [choisir-entrepreneur-villa-maroc](https://almmichgroup.com/choisir-entrepreneur-villa-maroc.md)
 - [ciment-bas-carbone-maroc](https://almmichgroup.com/ciment-bas-carbone-maroc.md)
-- [construire-ferme-maroc](https://almmichgroup.com/construire-ferme-maroc.md)
 - [construire-renover-villa-maroc-etranger](https://almmichgroup.com/construire-renover-villa-maroc-etranger.md)
 - [contact-en](https://almmichgroup.com/contact-en.md)
 - [contact-fr](https://almmichgroup.com/contact-fr.md)
-- [contact](https://almmichgroup.com/contact.md)
 - [contrat-construction-villa-maroc](https://almmichgroup.com/contrat-construction-villa-maroc.md)
-- [cout-villa-250m2-maroc](https://almmichgroup.com/cout-villa-250m2-maroc.md)
 - [cout-villa-maroc](https://almmichgroup.com/cout-villa-maroc.md)
 - [cuisines-sur-mesure](https://almmichgroup.com/cuisines-sur-mesure.md)
 - [demolition-maroc](https://almmichgroup.com/demolition-maroc.md)
@@ -55,7 +77,6 @@
 - [entreprise-construction-villa-rabat](https://almmichgroup.com/entreprise-construction-villa-rabat.md)
 - [estimateur-en](https://almmichgroup.com/estimateur-en.md)
 - [estimateur-fr](https://almmichgroup.com/estimateur-fr.md)
-- [estimateur](https://almmichgroup.com/estimateur.md)
 - [estimation-travaux](https://almmichgroup.com/estimation-travaux.md)
 - [etancheite-agadir](https://almmichgroup.com/etancheite-agadir.md)
 - [etancheite-bouskoura](https://almmichgroup.com/etancheite-bouskoura.md)
@@ -69,17 +90,14 @@
 - [etancheite-temara](https://almmichgroup.com/etancheite-temara.md)
 - [etapes-construction-villa-maroc](https://almmichgroup.com/etapes-construction-villa-maroc.md)
 - [experience-fondateur](https://almmichgroup.com/experience-fondateur.md)
-- [faq-construction-villa-maroc](https://almmichgroup.com/faq-construction-villa-maroc.md)
 - [fes](https://almmichgroup.com/fes.md)
 - [garantie](https://almmichgroup.com/garantie.md)
 - [guide-prix-almmich-2027](https://almmichgroup.com/guide-prix-almmich-2027.md)
 - [guide-villa](https://almmichgroup.com/guide-villa.md)
 - [gulf-investor-villa-morocco-ko](https://almmichgroup.com/gulf-investor-villa-morocco-ko.md)
 - [gulf-investor-villa-morocco-zh](https://almmichgroup.com/gulf-investor-villa-morocco-zh.md)
-- [gulf-investor-villa-morocco](https://almmichgroup.com/gulf-investor-villa-morocco.md)
 - [index-en](https://almmichgroup.com/index-en.md)
 - [index-fr](https://almmichgroup.com/index-fr.md)
-- [index](https://almmichgroup.com/index.md)
 - [investir-maroc-monde](https://almmichgroup.com/investir-maroc-monde.md)
 - [investir-villa-maroc-afrique](https://almmichgroup.com/investir-villa-maroc-afrique.md)
 - [investir-villa-maroc-amerique-nord](https://almmichgroup.com/investir-villa-maroc-amerique-nord.md)
@@ -92,16 +110,14 @@
 - [investir-villa-maroc-oman](https://almmichgroup.com/investir-villa-maroc-oman.md)
 - [investir-villa-maroc-qatar](https://almmichgroup.com/investir-villa-maroc-qatar.md)
 - [investir-villa-marrakech-golfe](https://almmichgroup.com/investir-villa-marrakech-golfe.md)
-- [investissement-villa-maroc-golfe](https://almmichgroup.com/investissement-villa-maroc-golfe.md)
 - [investissement-villa-maroc-libye](https://almmichgroup.com/investissement-villa-maroc-libye.md)
 - [investisseur-golfe-villa-maroc](https://almmichgroup.com/investisseur-golfe-villa-maroc.md)
 - [kenitra](https://almmichgroup.com/kenitra.md)
 - [marches-publics](https://almmichgroup.com/marches-publics.md)
 - [marrakech-en](https://almmichgroup.com/marrakech-en.md)
 - [marrakech-fr](https://almmichgroup.com/marrakech-fr.md)
-- [marrakech](https://almmichgroup.com/marrakech.md)
-- [mohammedia-fr](https://almmichgroup.com/mohammedia-fr.md)
 - [mohammedia](https://almmichgroup.com/mohammedia.md)
+- [mohammedia-fr](https://almmichgroup.com/mohammedia-fr.md)
 - [outils](https://almmichgroup.com/outils.md)
 - [packs-batiment-maroc](https://almmichgroup.com/packs-batiment-maroc.md)
 - [paiement](https://almmichgroup.com/paiement.md)
@@ -123,14 +139,11 @@
 - [plans-villas-maroc](https://almmichgroup.com/plans-villas-maroc.md)
 - [prix-construction-2027-maroc](https://almmichgroup.com/prix-construction-2027-maroc.md)
 - [prix-construction-m2-maroc](https://almmichgroup.com/prix-construction-m2-maroc.md)
-- [prix-construction-villa-maroc](https://almmichgroup.com/prix-construction-villa-maroc.md)
 - [prix-gros-oeuvre-maroc](https://almmichgroup.com/prix-gros-oeuvre-maroc.md)
 - [prix-maison-100m2-maroc](https://almmichgroup.com/prix-maison-100m2-maroc.md)
 - [prix-reparation-villa-2027-maroc](https://almmichgroup.com/prix-reparation-villa-2027-maroc.md)
 - [rabat-en](https://almmichgroup.com/rabat-en.md)
 - [rabat-fr](https://almmichgroup.com/rabat-fr.md)
-- [rabat](https://almmichgroup.com/rabat.md)
-- [realisations](https://almmichgroup.com/realisations.md)
 - [referencements](https://almmichgroup.com/referencements.md)
 - [renovation-cuisine-villa](https://almmichgroup.com/renovation-cuisine-villa.md)
 - [renovation-villa-maroc](https://almmichgroup.com/renovation-villa-maroc.md)
@@ -138,27 +151,26 @@
 - [sale](https://almmichgroup.com/sale.md)
 - [services-en](https://almmichgroup.com/services-en.md)
 - [services-fr](https://almmichgroup.com/services-fr.md)
-- [services](https://almmichgroup.com/services.md)
 - [tanger](https://almmichgroup.com/tanger.md)
 - [temara](https://almmichgroup.com/temara.md)
 - [tendances-villas-2027-maroc](https://almmichgroup.com/tendances-villas-2027-maroc.md)
-- [villa-agdal-rabat-fr](https://almmichgroup.com/villa-agdal-rabat-fr.md)
 - [villa-agdal-rabat](https://almmichgroup.com/villa-agdal-rabat.md)
-- [villa-anfa-casablanca-fr](https://almmichgroup.com/villa-anfa-casablanca-fr.md)
+- [villa-agdal-rabat-fr](https://almmichgroup.com/villa-agdal-rabat-fr.md)
 - [villa-anfa-casablanca](https://almmichgroup.com/villa-anfa-casablanca.md)
-- [villa-chrifia-marrakech-fr](https://almmichgroup.com/villa-chrifia-marrakech-fr.md)
+- [villa-anfa-casablanca-fr](https://almmichgroup.com/villa-anfa-casablanca-fr.md)
 - [villa-chrifia-marrakech](https://almmichgroup.com/villa-chrifia-marrakech.md)
-- [villa-dar-bouazza-fr](https://almmichgroup.com/villa-dar-bouazza-fr.md)
+- [villa-chrifia-marrakech-fr](https://almmichgroup.com/villa-chrifia-marrakech-fr.md)
 - [villa-dar-bouazza](https://almmichgroup.com/villa-dar-bouazza.md)
-- [villa-harhoura-temara-fr](https://almmichgroup.com/villa-harhoura-temara-fr.md)
+- [villa-dar-bouazza-fr](https://almmichgroup.com/villa-dar-bouazza-fr.md)
 - [villa-harhoura-temara](https://almmichgroup.com/villa-harhoura-temara.md)
-- [villa-hay-riad-rabat-fr](https://almmichgroup.com/villa-hay-riad-rabat-fr.md)
+- [villa-harhoura-temara-fr](https://almmichgroup.com/villa-harhoura-temara-fr.md)
 - [villa-hay-riad-rabat](https://almmichgroup.com/villa-hay-riad-rabat.md)
-- [villa-meknes-fr](https://almmichgroup.com/villa-meknes-fr.md)
+- [villa-hay-riad-rabat-fr](https://almmichgroup.com/villa-hay-riad-rabat-fr.md)
 - [villa-meknes](https://almmichgroup.com/villa-meknes.md)
-- [villa-palmeraie-marrakech-fr](https://almmichgroup.com/villa-palmeraie-marrakech-fr.md)
+- [villa-meknes-fr](https://almmichgroup.com/villa-meknes-fr.md)
 - [villa-palmeraie-marrakech](https://almmichgroup.com/villa-palmeraie-marrakech.md)
-- [villa-skhirat-fr](https://almmichgroup.com/villa-skhirat-fr.md)
+- [villa-palmeraie-marrakech-fr](https://almmichgroup.com/villa-palmeraie-marrakech-fr.md)
 - [villa-skhirat](https://almmichgroup.com/villa-skhirat.md)
-- [villa-souissi-rabat-fr](https://almmichgroup.com/villa-souissi-rabat-fr.md)
+- [villa-skhirat-fr](https://almmichgroup.com/villa-skhirat-fr.md)
 - [villa-souissi-rabat](https://almmichgroup.com/villa-souissi-rabat.md)
+- [villa-souissi-rabat-fr](https://almmichgroup.com/villa-souissi-rabat-fr.md)

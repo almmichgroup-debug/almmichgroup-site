@@ -1,16 +1,13 @@
 # Contact — Villa Construction in Morocco | Almmich Group
 
-
-
 > Contact Almmich Group, based in Rabat Agdal: WhatsApp +212 661-841633, email almmichgroup@gmail.com — projects across all of Morocco.
 
-
-
 Source: https://almmichgroup.com/contact-en.html
-
-
+Updated: 2026-12-28
 
 Contact — Villa Construction in Morocco | Almmich Group
+
+في أي صفحة ===== -->
 
 ALMMICH GROUP
 
@@ -34,6 +31,28 @@ Request a quote
 
 🇲🇦 Arabic
 
+FR
+
+EN
+
+Home
+
+Our services
+
+Our work
+
+Prices
+
+Library
+
+Our references
+
+Contact us
+
+Request a quote
+
+Contact us
+
 Tell us about
 
 your project
@@ -41,6 +60,8 @@ your project
 A WhatsApp message or the quote form is enough: we reply and agree the next step with you.
 
 Tired of promises with no follow-up? We track the site with photos and videos, step by step — written quote before we start.
+
+Request a quote
 
 WhatsApp / Phone
 
@@ -112,9 +133,15 @@ Estimate your project cost for free
 
 Instant estimate per square metre — and the real quote, written and detailed after the site visit.
 
+ALMMICH GROUP
+
+Construction • Renovation • Fit-out
+
 A construction and renovation company — demolition, houses and villas, fit-out and high-end renovation, with one accountable contact from start to handover.
 
 Follow us
+
+Our services
 
 Demolition
 
@@ -126,6 +153,8 @@ Renovation
 
 Navigation
 
+Home
+
 Your project journey
 
 Virtual tour
@@ -136,9 +165,33 @@ Our process
 
 Trust
 
+Request a quote
+
 About us
 
+Our work
+
+Our services
+
+Contact us
+
+About us
+
+Our work
+
+Our services
+
+Contact us
+
 Contact
+
++212 661-841633
+
+almmichgroup@gmail.com
+
+Imm 46, App 30, Avenue OQBA, Agdal, Rabat 10090
+
+Find us on Google Maps
 
 AL MMICH GROUP SARL AU
 
@@ -158,16 +211,34 @@ The first diagnosis from photos on WhatsApp is free; the technical visit and the
 
 ↑ Back to top
 
-✓ Written, itemised quote before work starts · ✓ Photo & video follow-up · ✓
+✓ Written, itemised quote before work starts  ·  ✓ Photo & video follow-up  ·  ✓
 
 One-year written warranty
 
-· ✓ Staged payments 30/40/30
+·  ✓ Staged payments 30/40/30
 
 WhatsApp
 
+🧮
+
 Estimate
+
+📞
 
 Call
 
+✕
+
 ★★★★★
+
+5.0 ★★★★★
+
+— 6 تقييمات حقيقية على Google
+
+Almmich Group — أكدال، الرباط. ضمان مكتوب سنة واحدة، devis مكتوب قبل البداية، ومتابعة بالصور والفيديو.
+
+شوف التقييمات ولا خلي تقييمك على Google
+
+·
+
+واتساب 0661841633

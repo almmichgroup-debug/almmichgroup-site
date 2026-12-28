@@ -1,24 +1,29 @@
 # 모로코 빌라 신축·리노베이션 — 한국 투자자를 위한 안내 | Almmich Group
 
-
-
 > 한국에서 모로코에 빌라를 짓거나 리노베이션하시나요? 라바트 소재 ALMMICH GROUP: 서면 devis(견적서), 해외에서 사진·동영상 현장 보고, 단계별 은행 송금, 1년 보증.
 
-
-
 Source: https://almmichgroup.com/gulf-investor-villa-morocco-ko.html
-
-
+Updated: 2026-12-28
 
 모로코 빌라 신축·리노베이션 — 한국 투자자를 위한 안내 | Almmich Group
 
 العربية
 
+·
+
 Français
+
+·
 
 English
 
+·
+
 한국어
+
+·
+
+中文
 
 ALMMICH GROUP
 
@@ -33,6 +38,10 @@ Cost Calculator
 Payment
 
 Contact
+
+English
+
+العربية
 
 한국에서 모로코에 빌라를 짓거나 리노베이션하시나요?
 
@@ -85,6 +94,8 @@ WhatsApp으로 문의하기
 구조 공사(gros œuvre)는 1,700 MAD/m²(경제형), 2,000 MAD/m²(중급), 2,500 MAD/m²(고급)부터이며, 프로젝트에 따라 ±15% 범위입니다. 리노베이션은 면적만으로 가격을 정하지 않습니다: 먼저 수리할 부분을 확인하며, 첫 견적은 현장 확인과 서면 devis 전까지 참고용입니다.
 
 모로코 빌라 m²당 비용 →
+
+·
 
 비용 계산기 사용하기 →
 

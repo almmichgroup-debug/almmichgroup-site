@@ -1,14 +1,9 @@
 # Build a Villa in Morocco — Cost per m² | Almmich Group Rabat
 
-
-
 > How much does it cost to build a villa in Morocco? From 1,700 to 2,500 MAD/m² depending on finish level. Almmich Group, Agdal Rabat — written quote.
 
-
-
 Source: https://almmichgroup.com/build-villa-morocco-cost.html
-
-
+Updated: 2026-12-28
 
 Build a Villa in Morocco — Cost per m² | Almmich Group Rabat
 
@@ -77,6 +72,36 @@ The first diagnosis from photos on WhatsApp is free; the technical visit and the
 🧮 Estimate my villa
 
 🌐 https://almmichgroup.com — Agdal, Rabat, Morocco
+
+Trusted builder in Morocco — remote follow-up for Gulf and international clients
+
+Direct answer (updated 28/12/2026):
+
+villa structure (gros œuvre) at Almmich Group costs
+
+ÉCO 1,700 / MOYEN 2,000 / HAUT 2,500 MAD/m² (±15%)
+
+. Example: a 200 m² structure is about 340,000 / 400,000 / 500,000 MAD depending on level — structure only, land and side costs excluded, indicative orientation only.
+
+How it works from abroad: free first photo diagnosis on WhatsApp, technical site visit, then a detailed written devis (
+
+600 MAD, deducted in full from the first payment
+
+) before anything starts. One accountable company in Agdal, Rabat, photo and video follow-up at every stage, written one-year warranty with free inspections at 6 and 12 months. Google rating:
+
+5.0 ★ (6 real reviews)
+
+—
+
+read them
+
+.
+
+For land purchase, permits, taxes or money transfers, always confirm the current rules with your notary and bank; we build and renovate, we do not give legal advice. WhatsApp
+
++212 661-841633
+
+.
 
 أسئلة شائعة
 
