@@ -1,0 +1,18 @@
+name: publish-achghal-pro-2026-12-28
+on:
+  push:
+    paths: ['achghal-pro-2026-12-28.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o achghal-pro-2026-12-28.zip
+          git config user.name "almmichgroup-debug"
+          git config user.email "almmichgroup@gmail.com"
+          git add -A
+          git commit -m "Achghal pro 28/12: portfolio visible, chaque photo sa carte, logo" || echo "nothing"
+          git push
