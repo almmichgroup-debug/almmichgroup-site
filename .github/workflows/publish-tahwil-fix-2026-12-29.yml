@@ -1,0 +1,20 @@
+name: publish-tahwil-fix-2026-12-29
+on:
+  push:
+    paths: ['tahwil-fix-2026-12-29.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o tahwil-fix-2026-12-29.zip
+          python3 patch-tahwil-fix.py
+          rm patch-tahwil-fix.py
+          git config user.name "almmichgroup-debug"
+          git config user.email "almmichgroup@gmail.com"
+          git add -A
+          git commit -m "Tahwil-fix 29/12: estimator detail readable + phone link identity + bar clearance" || echo "nothing"
+          git push
