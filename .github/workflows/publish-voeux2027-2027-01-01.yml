@@ -1,0 +1,20 @@
+name: publish-voeux2027-2027-01-01
+on:
+  push:
+    paths: ['voeux2027-2027-01-01.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o voeux2027-2027-01-01.zip
+          python3 patch-voeux2027.py
+          rm patch-voeux2027.py
+          git config user.name "almmichgroup-debug"
+          git config user.email "almmichgroup@gmail.com"
+          git add -A
+          git commit -m "Voeux 2027: page voeux-2027 + bloc accueil + sitemap/llms" || echo "nothing"
+          git push
