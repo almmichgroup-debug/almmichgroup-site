@@ -1,0 +1,20 @@
+name: publish-luxury-cities-countries-2027-01-02
+on:
+  push:
+    paths: ['luxury-cities-countries-2027-01-02.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o luxury-cities-countries-2027-01-02.zip
+          python3 patch-luxury-2027-01-02.py
+          rm patch-luxury-2027-01-02.py luxury-cities-countries-2027-01-02.zip
+          git config user.name "almmichgroup-debug"
+          git config user.email "almmichgroup@gmail.com"
+          git add -A
+          git commit -m "Luxury cities+countries 2027-01-02: 23 pages immeubles/villas luxe + diaspora/Golfe + audit fixes" || echo "nothing"
+          git push
