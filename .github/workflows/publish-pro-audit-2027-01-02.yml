@@ -1,0 +1,20 @@
+name: publish-pro-audit-2027-01-02
+on:
+  push:
+    paths: ['pro-audit-2027-01-02.zip']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -o pro-audit-2027-01-02.zip
+          python3 patch-pro-audit-2027-01-02.py
+          rm patch-pro-audit-2027-01-02.py pro-audit-2027-01-02.zip
+          git config user.name "almmichgroup-debug"
+          git config user.email "almmichgroup@gmail.com"
+          git add -A
+          git commit -m "Pro audit 2027-01-02: og/twitter, pixel alt, luxury unique local content, depth<=2, meta trim, llms date" || echo "nothing"
+          git push
